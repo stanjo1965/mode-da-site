@@ -1,4 +1,26 @@
-<title>모드다 · AX 컨설턴트 양성 과정</title>
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모두다 · AX 아카데미 (3개 과정)</title>
+<meta name="description" content="모두다 AX 아카데미 — AX 컨설턴트 · 기업 AX 챔피언 · 프로덕트 창업 세 과정. 하루 100장+ 강의안과 강별 실습데이터, 앞 산출물이 다음 실습의 입력이 되는 연속 따라하기.">
+<link rel="canonical" href="landing.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='4' fill='%230f172a'/%3E%3Ccircle cx='4.5' cy='6' r='2' fill='%23fff'/%3E%3Ccircle cx='15' cy='4.8' r='2' fill='%23fff'/%3E%3Ccircle cx='11.5' cy='15' r='2' fill='%23fff'/%3E%3Cpath d='M4.5 6 15 4.8M15 4.8 11.5 15M4.5 6l7 9' stroke='%23fff' stroke-width='1.2' fill='none' opacity='.85'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두다 MODE-DA">
+<meta property="og:title" content="모두다 · AX 아카데미 (3개 과정)">
+<meta property="og:description" content="모두다 AX 아카데미 — AX 컨설턴트 · 기업 AX 챔피언 · 프로덕트 창업 세 과정. 하루 100장+ 강의안과 강별 실습데이터, 앞 산출물이 다음 실습의 입력이 되는 연속 따라하기.">
+<meta property="og:image" content="assets/og-cover.svg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="모두다 · AX 아카데미 (3개 과정)">
+<meta name="twitter:description" content="모두다 AX 아카데미 — AX 컨설턴트 · 기업 AX 챔피언 · 프로덕트 창업 세 과정. 하루 100장+ 강의안과 강별 실습데이터, 앞 산출물이 다음 실습의 입력이 되는 연속 따라하기.">
+<meta name="twitter:image" content="assets/og-cover.svg">
+<meta name="theme-color" content="#0f172a">
+<!-- 머리말 드롭다운(.nav-drop/.sol-panel/.sol-item) 규칙은 site.css 에만 있다.
+     이 줄이 없으면 솔루션 메뉴가 스타일 없이 쏟아진다. 인라인 style 앞에 두어 페이지 고유 규칙을 살린다. -->
+<link rel="stylesheet" href="assets/site.css">
 <style>
   :root{
     --blue:#3182F6; --blue-press:#1B64DA; --blue-weak:#E8F3FF;
@@ -248,16 +270,143 @@
   footer{padding:46px 0 60px;border-top:1px solid var(--line)}
   footer .wrap{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;align-items:flex-start}
   footer .fine{font-size:13px;color:var(--text3);max-width:60ch;line-height:1.65;font-weight:500}
-</style>
 
+  /* ===== 공통 chip ===== */
+  .chip{font-size:12px;font-weight:700;color:var(--text3);background:var(--band);border:1px solid var(--line);
+    border-radius:var(--r-chip);padding:5px 12px}
+
+  /* ===== 3개 과정 오버뷰 카드 ===== */
+  .progs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+  .prog{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px;
+    box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .16s,box-shadow .2s}
+  .prog:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .prog .pk{font-size:12.5px;font-weight:800;letter-spacing:.02em;text-transform:uppercase;color:var(--accent)}
+  .prog.c2 .pk{color:var(--green)} .prog.c3 .pk{color:var(--warm)}
+  .prog h3{font-size:21px;margin-top:9px}
+  .prog .one{margin-top:10px;font-size:14.5px;color:var(--text2);font-weight:500;line-height:1.55}
+  .prog .meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
+  .prog .days{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+  .prog .days li{font-size:13px;color:var(--text2);font-weight:500}
+  .prog .days li .dn{font-family:var(--mono);font-size:11px;color:var(--accent);font-weight:700;margin-right:7px}
+  .prog.c2 .days li .dn{color:var(--green)} .prog.c3 .days li .dn{color:var(--warm)}
+  .prog .nums{display:flex;gap:16px;margin-top:16px;border-top:1px solid var(--line);padding-top:14px;flex-wrap:wrap}
+  .prog .nums .n{font-size:17px;font-weight:800;color:var(--text);letter-spacing:-.02em}
+  .prog .nums .l{font-size:11px;color:var(--text3);font-weight:600;margin-top:1px}
+  .prog .out{margin-top:14px;font-size:12.5px;color:var(--text3);font-weight:600;line-height:1.55}
+  .prog .out b{color:var(--text2)}
+  .prog .act{margin-top:auto;padding-top:18px;display:flex;gap:8px;flex-wrap:wrap}
+  .prog .act .btn{flex:1 1 auto;justify-content:center}
+  @media(max-width:860px){.progs{grid-template-columns:1fr}}
+
+  /* ===== 공통 강점 5칸 ===== */
+  .str{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:34px}
+  .str .tile{padding:22px}
+  .str .tile h3{font-size:17px}
+  .str .tile p{margin-top:9px;font-size:13px;color:var(--text2);font-weight:500;line-height:1.5}
+  @media(max-width:900px){.str{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.str{grid-template-columns:1fr}}
+
+  /* ===== 과정 섹션 리드 ===== */
+  .clead{display:flex;gap:18px;align-items:flex-start;border-top:3px solid var(--accent);padding-top:26px}
+  .clead.c2{border-top-color:var(--green)} .clead.c3{border-top-color:var(--warm)}
+  .clead .ctag{font-family:var(--mono);font-weight:800;font-size:14px;color:#fff;background:var(--accent);
+    border-radius:12px;padding:9px 13px;white-space:nowrap}
+  .clead.c2 .ctag{background:var(--green)} .clead.c3 .ctag{background:var(--warm)}
+  .clead h2{font-size:clamp(26px,3.6vw,42px)}
+  .clead .one{margin-top:12px;color:var(--text2);font-size:17px;font-weight:500;max-width:60ch}
+  .clead .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  @media(max-width:560px){.clead{flex-direction:column;gap:14px}}
+
+  /* ===== 산출물 그리드 ===== */
+  .outs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+  .outs .o{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:18px;box-shadow:var(--shadow-sm)}
+  .outs .o .t{font-size:12px;font-weight:800;color:var(--accent)}
+  .outs .o p{font-size:13.5px;color:var(--text2);font-weight:600;margin-top:7px;line-height:1.5}
+  .c2 .outs .o .t{color:var(--green)} .c3 .outs .o .t{color:var(--warm)}
+  @media(max-width:820px){.outs{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.outs{grid-template-columns:1fr}}
+
+  /* ===== 학습 자료 (교재·부록) ===== */
+  .matwrap{display:flex;flex-direction:column;gap:18px;margin-top:44px}
+  .matgrp{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px;
+    box-shadow:var(--shadow-sm);border-top:3px solid var(--accent);transition:transform .18s ease,box-shadow .22s ease}
+  .matgrp:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .matgrp.g2{border-top-color:var(--green)} .matgrp.g3{border-top-color:var(--warm)}
+  .matgrp .gh{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .matgrp .gk{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--accent)}
+  .matgrp.g2 .gk{color:var(--green)} .matgrp.g3 .gk{color:var(--warm)}
+  .matgrp .gt{font-size:20px;font-weight:800;letter-spacing:-.025em}
+  .matgrp .gd{font-size:13.5px;color:var(--text3);font-weight:600;margin-top:6px;line-height:1.5}
+  .matlist{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
+  .matcard{border:1px solid var(--line);border-radius:var(--r-sm);padding:16px 17px;background:var(--band);
+    display:flex;gap:13px;align-items:flex-start;transition:border-color .18s ease,transform .18s ease,box-shadow .2s ease}
+  .matcard:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+  .matgrp.g2 .matcard:hover{border-color:var(--green)} .matgrp.g3 .matcard:hover{border-color:var(--warm)}
+  .matcard .mt{font-family:var(--mono);font-size:10.5px;font-weight:800;color:#fff;background:var(--accent);
+    border-radius:7px;padding:5px 8px;letter-spacing:.03em;white-space:nowrap;flex-shrink:0;margin-top:1px}
+  .matgrp.g2 .matcard .mt{background:var(--green)} .matgrp.g3 .matcard .mt{background:var(--warm)}
+  .matcard .mb{flex:1;min-width:0}
+  .matcard .mb b{display:block;font-size:14.5px;font-weight:700;color:var(--text);letter-spacing:-.01em}
+  .matcard .mb span{display:block;font-size:12.5px;color:var(--text3);font-weight:500;margin-top:4px;line-height:1.45}
+  .matcard .badge{align-self:flex-start;font-size:10.5px;font-weight:700;color:var(--text3);background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--r-chip);padding:4px 10px;white-space:nowrap;flex-shrink:0}
+  .matnote{margin-top:22px;font-size:13.5px;color:var(--text3);font-weight:500;line-height:1.65}
+  @media(max-width:640px){.matlist{grid-template-columns:1fr}.matgrp{padding:22px}}
+
+  /* ===== 섹션 진입 페이드 (IntersectionObserver) ===== */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Course","name":"AX 컨설턴트 양성 과정","description":"10일 집중 · 개론 6강과 실전 10강, 딥트윈 8 STEP","url":"landing.html","provider":{"@type":"EducationalOrganization","name":"모두다 MODE-DA"}}</script>
+</head>
+<body>
 <header class="bar">
   <div class="wrap">
     <div class="brand">
       <span class="m"><svg width="18" height="18" viewBox="0 0 20 20"><circle cx="4" cy="6" r="2.3" fill="#fff"/><circle cx="15.5" cy="4.5" r="2.3" fill="#fff"/><circle cx="12" cy="15.5" r="2.3" fill="#fff"/><path d="M4 6 15.5 4.5M15.5 4.5 12 15.5M4 6l8 9.5" stroke="#fff" stroke-width="1.4" fill="none" opacity=".85"/></svg></span>
-      <div>모드다 <span style="color:var(--text3)">MODE-DA</span><small>AX 컨설턴트 양성 과정</small></div>
+      <div>모두다 <span style="color:var(--text3)">MODE-DA</span><small>AX 아카데미 · 3개 과정</small></div>
     </div>
-    <nav class="links">
+    <nav class="links" id="navLinks">
       <a href="philosophy.html">사상</a><a href="platform.html">플랫폼</a>
+      <div class="nav-drop" id="navDrop">
+      <button class="nav-drop-btn" id="solBtn" type="button" aria-expanded="false" aria-controls="solPanel" data-href="solutions.html">솔루션 <span class="caret" aria-hidden="true"></span></button>
+      <div class="sol-panel" id="solPanel" role="group" aria-label="솔루션 목록">
+        <div class="sol-grid">
+        <a class="sol-item" href="solution-grounded-knowledge-base.html">
+          <span class="sol-code">S1</span>
+          <span class="sol-text"><strong>근거 있는 지식 기반</strong><em>Grounded Knowledge Base</em><small>출처 없는 답을 하지 않는 지식 기반을 만듭니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-agent-operations.html">
+          <span class="sol-code">S2</span>
+          <span class="sol-text"><strong>AI 운영센터 — 실행하는 AI 조직</strong><em>Agent Operations</em><small>답변이 아니라 실행까지, 사람 승인을 거쳐 갑니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-business-ontology-layer.html">
+          <span class="sol-code">S3</span>
+          <span class="sol-text"><strong>업무 온톨로지 계층</strong><em>Business Ontology Layer</em><small>데이터를 옮기는 게 아니라 업무 객체로 다시 세웁니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-owned-erp.html">
+          <span class="sol-code">S4</span>
+          <span class="sol-text"><strong>소유하는 맞춤 ERP</strong><em>Owned ERP</em><small>업무를 ERP에 맞추지 않습니다. ERP를 업무에 맞춥니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-continuous-modernization.html">
+          <span class="sol-code">S5</span>
+          <span class="sol-text"><strong>무중단 현대화</strong><em>Continuous Modernization</em><small>레거시를 멈추지 않은 채, 모듈 하나씩 바꿉니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-knowledge-compounding.html">
+          <span class="sol-code">S6</span>
+          <span class="sol-text"><strong>지식 복리</strong><em>Knowledge Compounding</em><small>한 일이 다음 일을 빠르게 만듭니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        </div>
+        <a class="sol-all" href="solutions.html">솔루션 전체 보기 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
       <a href="landing.html" class="on">AX 컨설턴트</a><a href="champion.html">기업 AX 챔피언</a><a href="startup.html">프로덕트 창업</a><a href="courses.html">과정 비교</a>
     </nav>
     <div class="navr">
@@ -265,6 +414,7 @@
       <span class="authbox" data-auth-slot>
         </span>
       <a href="#apply" class="btn btn-primary sm" data-apply>지원하기</a>
+      <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navLinks"><span class="bl" aria-hidden="true"></span><span class="bl" aria-hidden="true"></span><span class="bl" aria-hidden="true"></span></button>
     </div>
   </div>
 </header>
@@ -274,19 +424,19 @@
   <canvas id="twincanvas" aria-hidden="true"></canvas>
   <div class="glow"></div>
   <div class="wrap">
-    <span class="hchip"><span class="d"></span>모드다 · 1기 알파 · 인터뷰 선발</span>
-    <h1>도구를 넘어,<br><span class="b">설계자</span><span class="u">로.</span></h1>
-    <p class="sub">말하는 컨설턴트가 아니라 <b style="color:#fff">만드는 컨설턴트</b>.
-      온톨로지·에이전트로 고객 업무를 복제하고, 5주 안에 실전 프로젝트와 해커톤으로 데뷔합니다.</p>
+    <span class="hchip"><span class="d"></span>모두다 AX 아카데미 · 3개 과정 · 1기 알파 <b style="color:#7ee2a8">모집 중</b> · 수시 접수</span>
+    <h1>배우고 끝이 아니라,<br><span class="b">만들어</span><span class="u"> 냅니다.</span></h1>
+    <p class="sub"><b style="color:#fff">AX 컨설턴트 · 기업 AX 챔피언 · 프로덕트 창업</b> — 세 과정 모두
+      하루 100장+ 강의안과 강별 실습데이터로, 앞에서 만든 산출물이 다음 실습의 입력이 되는 연속 따라하기로 배웁니다.</p>
     <div class="row">
-      <a href="#apply" class="btn btn-primary" data-apply>지원하기</a>
-      <a href="#curr" class="btn btn-line" style="color:#cdd8ec">커리큘럼 보기</a>
+      <a href="#programs" class="btn btn-primary">3개 과정 보기</a>
+      <a href="#common" class="btn btn-line" style="color:#cdd8ec">공통 강점 보기</a>
     </div>
     <div class="metrics">
-      <div><div class="n tnum">100시간</div><div class="l">5주 하이브리드</div></div>
-      <div><div class="n tnum">10일</div><div class="l">무상 실전 프로젝트</div></div>
-      <div><div class="n tnum">8단계</div><div class="l">딥트윈 구축</div></div>
-      <div><div class="n">1박2일</div><div class="l">해커톤 데뷔</div></div>
+      <div><div class="n tnum">3개</div><div class="l">과정 (컨설턴트·챔피언·창업)</div></div>
+      <div><div class="n tnum">100장+</div><div class="l">하루 강의안</div></div>
+      <div><div class="n">강별</div><div class="l">실습 데이터셋</div></div>
+      <div><div class="n">연속</div><div class="l">따라하기 실습</div></div>
     </div>
   </div>
 </section>
@@ -294,13 +444,149 @@
 <!-- PROMISE -->
 <section>
   <div class="wrap promise">
-    <div class="q">“AX 컨설턴트를 한 번이라도 <span class="hl">실전으로 띄워 본 사람</span>”으로
-      만드는 것. 그것이 이 과정의 유일한 목표입니다.</div>
+    <div class="q">강의만 듣고 끝나는 교육이 아니라, <span class="hl">직접 손으로 만들어 산출물로 남기는</span>
+      교육. 세 과정 모두 같은 원칙으로 설계했습니다.</div>
     <div class="kpi4">
-      <div class="c"><div class="n">13강</div><div class="l">컨설팅 커리큘럼</div></div>
-      <div class="c"><div class="n">8단계</div><div class="l">딥트윈 구축</div></div>
-      <div class="c"><div class="n">10일</div><div class="l">무상 프로젝트</div></div>
-      <div class="c"><div class="n">데뷔</div><div class="l">인증·포트폴리오</div></div>
+      <div class="c"><div class="n">2,573장</div><div class="l">3개 과정 강의안 합계</div></div>
+      <div class="c"><div class="n">2,200p+</div><div class="l">3개 과정 교재 합계</div></div>
+      <div class="c"><div class="n">강별</div><div class="l">실습 데이터셋</div></div>
+      <div class="c"><div class="n">연속</div><div class="l">앞 산출물→다음 입력</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS : 3개 과정 오버뷰 -->
+<section id="programs" class="band">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">AX 아카데미 · 세 개의 과정</div>
+      <h2>목표는 다르지만, 만드는 방식은 같습니다</h2>
+      <p>컨설턴트로 데뷔하든, 사내 챔피언이 되든, 내 프로덕트를 런칭하든 — 세 과정 모두
+        하루 100장+ 강의안·강별 실습데이터·연속 따라하기로 진행합니다.</p>
+    </div>
+    <div class="progs">
+      <div class="prog c1">
+        <div class="pk">Track ① · Consultant</div>
+        <h3>AX 컨설턴트 양성 과정</h3>
+        <p class="one">말하는 컨설턴트가 아니라 <b>만드는 컨설턴트</b>. 온톨로지·에이전트로 고객 업무를 복제해 데뷔합니다.</p>
+        <div class="meta"><span class="chip">대상 · 예비/1인 지식창업 · 현업 전환</span><span class="chip">10일 집중 + 실전·해커톤</span></div>
+        <ul class="days">
+          <li><span class="dn">Day1–3</span>AX 컨설팅 개론 (정체성·시장·거버넌스)</li>
+          <li><span class="dn">Day4–7</span>실전 A–Z (발굴·진단·제안·계약·수행·확장)</li>
+          <li><span class="dn">Day8–10</span>딥트윈 8 STEP (온톨로지→배포)</li>
+          <li><span class="dn">필드</span>무상 실전 프로젝트 → 1박2일 해커톤·데뷔</li>
+        </ul>
+        <div class="nums">
+          <div><div class="n">약 1,211장</div><div class="l">강의안 Day1~10</div></div>
+          <div><div class="n">약 1,279p</div><div class="l">교재 + 부록 워크북</div></div>
+        </div>
+        <div class="out"><b>산출물</b> 진단서·제안서·SOW·딥트윈 8STEP 납품물·최종보고서·데뷔 인증</div>
+        <div class="act">
+          <a href="#apply" class="btn btn-primary sm" data-apply data-course="consultant">지원하기</a>
+          <a href="#consultant" class="btn btn-line sm">자세히</a>
+        </div>
+      </div>
+
+      <div class="prog c2">
+        <div class="pk">Track ② · Champion</div>
+        <h3>기업 AX 챔피언 과정</h3>
+        <p class="one">외부 컨설턴트가 떠나면 지식도 떠납니다. <b>사내에서 계속 굴릴 챔피언</b>을 길러 암묵지를 자산으로.</p>
+        <div class="meta"><span class="chip">대상 · 사내 실무자(임직원)</span><span class="chip">5일 집합 · 8주 운영</span></div>
+        <ul class="days">
+          <li><span class="dn">CDay1</span>리더십 · 조직 정렬</li>
+          <li><span class="dn">CDay2</span>부서 진단 · 유스케이스 발굴</li>
+          <li><span class="dn">CDay3</span>환경 · 온톨로지 · 에이전트</li>
+          <li><span class="dn">CDay4</span>통합 · 검증배포 · 확산</li>
+          <li><span class="dn">CDay5</span>거버넌스 · 성과관리 · 발표</li>
+        </ul>
+        <div class="nums">
+          <div><div class="n">약 719장</div><div class="l">강의안 CDay1~5</div></div>
+          <div><div class="n">약 469p</div><div class="l">교재</div></div>
+        </div>
+        <div class="out"><b>산출물</b> 내 업무 자동화 지도·대시보드·자동화/에이전트·부서 AX 실행 청사진</div>
+        <div class="act">
+          <a href="#apply" class="btn btn-primary sm" data-apply data-course="champion">지원하기</a>
+          <a href="#champion" class="btn btn-line sm">자세히</a>
+        </div>
+      </div>
+
+      <div class="prog c3">
+        <div class="pk">Track ③ · Product</div>
+        <h3>프로덕트 창업 과정</h3>
+        <p class="one">만들기 전에 팔릴지부터. 바이브코딩·랄프 루프로 <b>회원가입·결제까지 붙여 실제 배포</b>합니다.</p>
+        <div class="meta"><span class="chip">대상 · 예비/1인 창업자</span><span class="chip">5일 · 8주</span></div>
+        <ul class="days">
+          <li><span class="dn">PDay1</span>아이디어 · 시장 검증</li>
+          <li><span class="dn">PDay2</span>MVP · 바이브코딩</li>
+          <li><span class="dn">PDay3</span>데이터/자동화 · 결제 · 검증배포</li>
+          <li><span class="dn">PDay4</span>런칭 · 그로스 · 가격</li>
+          <li><span class="dn">PDay5</span>자동화 · 스케일 · 데모데이</li>
+        </ul>
+        <div class="nums">
+          <div><div class="n">약 643장</div><div class="l">강의안 PDay1~5</div></div>
+          <div><div class="n">약 459p</div><div class="l">교재</div></div>
+        </div>
+        <div class="out"><b>산출물</b> 검증 리포트·배포된 MVP(로그인·결제)·런칭 킷·데모데이 발표</div>
+        <div class="act">
+          <a href="#apply" class="btn btn-primary sm" data-apply data-course="product">지원하기</a>
+          <a href="#product" class="btn btn-line sm">자세히</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMON : 공통 강점 + 비교표 -->
+<section id="common">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">왜 모두다인가 · 공통 강점</div>
+      <h2>세 과정을 관통하는 다섯 가지</h2>
+      <p>“AI로 대충 만든 커리큘럼”과 다른 지점입니다. 분량이 아니라 <b style="color:var(--text)">손으로 만들어 남기는 구조</b>가 핵심입니다.</p>
+    </div>
+    <div class="str">
+      <div class="tile"><div class="k">01</div><h3>하루 100장+ 강의안</h3><p>Day별 100장이 넘는 슬라이드로 개념·예시·실습을 촘촘히 연결합니다.</p></div>
+      <div class="tile warm"><div class="k">02</div><h3>강별 실습데이터</h3><p>강의마다 실제 CSV·스크립트 등 실습 데이터셋이 함께 제공됩니다.</p></div>
+      <div class="tile"><div class="k">03</div><h3>연속 따라하기</h3><p>앞 강의의 산출물이 다음 강의의 입력이 되어 하나의 프로젝트로 이어집니다.</p></div>
+      <div class="tile warm"><div class="k">04</div><h3>결과 화면 캡처</h3><p>“여기까지 하면 이 화면”이 보이도록 결과 화면을 함께 담았습니다.</p></div>
+      <div class="tile"><div class="k">05</div><h3>딥트윈 방법론</h3><p>온톨로지·데이터·에이전트로 업무를 복제하는 공통 방법론 위에 세 과정이 서 있습니다.</p></div>
+    </div>
+    <div class="cmp" style="margin-top:40px">
+      <table class="ct">
+        <thead><tr><th>관점</th><th>AX 컨설턴트</th><th>기업 AX 챔피언</th><th>프로덕트 창업</th></tr></thead>
+        <tbody>
+          <tr><td class="k">대상</td><td class="o">예비/1인 지식창업 · 현업 전환</td><td class="o">사내 실무자(임직원)</td><td class="o">예비/1인 창업자</td></tr>
+          <tr><td class="k">기간</td><td class="o">10일 집중 + 실전·해커톤</td><td class="o">5일 집합 · 8주 운영</td><td class="o">5일 · 8주</td></tr>
+          <tr><td class="k">일자</td><td class="o">Day1~10</td><td class="o">CDay1~5</td><td class="o">PDay1~5</td></tr>
+          <tr><td class="k">강의안</td><td class="x">약 1,211장</td><td class="x">약 719장</td><td class="x">약 643장</td></tr>
+          <tr><td class="k">교재</td><td class="o">약 1,279p + 부록 워크북</td><td class="o">약 469p</td><td class="o">약 459p</td></tr>
+          <tr><td class="k">실습데이터</td><td class="x">강별 제공</td><td class="x">강별 제공</td><td class="x">강별 제공</td></tr>
+          <tr><td class="k">마무리</td><td class="o">무상 프로젝트 → 해커톤·데뷔</td><td class="o">부서 AX 실행 청사진 발표</td><td class="o">데모데이</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 과정 ① AX 컨설턴트 (상세) ================= -->
+<section class="band" style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="clead c1" id="consultant">
+      <span class="ctag">과정 ①</span>
+      <div>
+        <h2>AX 컨설턴트 양성 과정</h2>
+        <p class="one">이론이 아니라 데뷔로 증명합니다. 컨설팅 역량과 딥트윈 구축 역량을 함께 길러, 실제 고객 프로젝트와 해커톤으로 마무리합니다.</p>
+        <div class="meta">
+          <span class="chip">대상 · 예비/1인 지식창업 · 현업 전환</span>
+          <span class="chip">10일 집중 + 실전·해커톤</span>
+          <span class="chip">강의안 약 1,211장 (Day1~10)</span>
+          <span class="chip">교재 약 1,279p + 부록 워크북</span>
+        </div>
+        <div class="act" style="margin-top:18px;display:flex;gap:8px;flex-wrap:wrap">
+          <a href="#apply" class="btn btn-primary sm" data-apply data-course="consultant">지원하기</a>
+          <a href="curriculum.html" class="btn btn-line sm">커리큘럼 전문</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -525,22 +811,234 @@
   </div>
 </section>
 
+<!-- ================= 과정 ② 기업 AX 챔피언 ================= -->
+<section id="champion" class="band c2">
+  <div class="wrap">
+    <div class="clead c2">
+      <span class="ctag">과정 ②</span>
+      <div>
+        <h2>기업 AX 챔피언 과정</h2>
+        <p class="one">담당자가 바뀌면 사라지던 판단 기준을 대시보드·자동화·에이전트·운영 문서라는
+          회사 자산으로. 사내 챔피언을 길러 전사 내재화까지 이어갑니다.</p>
+        <div class="meta">
+          <span class="chip">대상 · 사내 실무자(임직원)</span>
+          <span class="chip">5일 집합 · 8주 운영</span>
+          <span class="chip">강의안 약 719장 (CDay1~5)</span>
+          <span class="chip">교재 약 469p</span>
+          <span class="chip">강별 실습데이터</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="parts" style="margin-top:36px">
+      <details class="part" open>
+        <summary><span class="rn">1</span><span><span class="pt">리더십 &amp; 조직 정렬</span><div class="pd"><span class="mono">CDay1</span> · 챔피언의 토대</div></span><span class="pl">+</span></summary>
+        <div class="body"><ol>
+          <li><span class="ln">M1</span><span class="t"><b>왜 기업에 AX 챔피언인가</b> — 외부 의존의 한계와 내재화</span></li>
+          <li><span class="ln">M2</span><span class="t"><b>챔피언의 역할과 변화관리</b> — 코터·ADKAR, 저항은 정보다</span></li>
+          <li><span class="ln">M3</span><span class="t"><b>AX 핵심 개념</b> — 조직 눈높이로 설명하는 법</span></li>
+        </ol></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">2</span><span><span class="pt">부서 진단 &amp; 유스케이스 발굴</span><div class="pd"><span class="mono">CDay2</span> · 스프린트 ①</div></span><span class="pl">+</span></summary>
+        <div class="body"><ol>
+          <li><span class="ln">M4</span><span class="t"><b>부서 업무·데이터·시스템 3축 진단</b></span></li>
+          <li><span class="ln">M5</span><span class="t"><b>유스케이스 발굴과 우선순위</b> — 반복형/판단형/관계형 분해</span></li>
+          <li><span class="ln">M6</span><span class="t"><b>데이터·보안 사전 점검</b></span></li>
+        </ol></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">3</span><span><span class="pt">환경 · 온톨로지 · 에이전트</span><div class="pd"><span class="mono">CDay3</span> · 파일럿 구축(딥트윈 축약)</div></span><span class="pl">+</span></summary>
+        <div class="body"><ol>
+          <li><span class="ln">M7</span><span class="t"><b>환경설정 &amp; 성공기준(하네스)</b></span></li>
+          <li><span class="ln">M8</span><span class="t"><b>온톨로지 &amp; 데이터 파이프라인</b></span></li>
+          <li><span class="ln">M9</span><span class="t"><b>에이전트 &amp; 자동화 (HITL)</b></span></li>
+        </ol></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">4</span><span><span class="pt">통합 · 검증배포 · 확산</span><div class="pd"><span class="mono">CDay4</span> · 스프린트 ②~③</div></span><span class="pl">+</span></summary>
+        <div class="body"><ol>
+          <li><span class="ln">M10</span><span class="t"><b>통합 · 회원/권한 &amp; RAG</b></span></li>
+          <li><span class="ln">M11</span><span class="t"><b>검증 · 배포 · 운영</b></span></li>
+          <li><span class="ln">M12</span><span class="t"><b>확산 전략</b> — Land &amp; Expand</span></li>
+        </ol></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">5</span><span><span class="pt">거버넌스 · 성과관리 · 발표</span><div class="pd"><span class="mono">CDay5</span> · 마무리</div></span><span class="pl">+</span></summary>
+        <div class="body"><ol>
+          <li><span class="ln">M13</span><span class="t"><b>AX 거버넌스</b></span></li>
+          <li><span class="ln">M14</span><span class="t"><b>성과관리 &amp; ROI</b></span></li>
+          <li><span class="ln">M15</span><span class="t"><b>[팀 프로젝트] 부서 AX 실행 청사진 발표</b> · 시상</span></li>
+        </ol></div>
+      </details>
+    </div>
+
+    <div class="outs">
+      <div class="o"><div class="t">산출물 01</div><p>내 업무 자동화 지도 1장</p></div>
+      <div class="o"><div class="t">산출물 02</div><p>대시보드 1개</p></div>
+      <div class="o"><div class="t">산출물 03</div><p>자동화 / 에이전트</p></div>
+      <div class="o"><div class="t">산출물 04</div><p>부서 AX 실행 청사진 1부</p></div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:26px">
+      <a href="#apply" class="btn btn-primary sm" data-apply data-course="champion">지원하기</a>
+      <a href="champion.html" class="btn btn-line sm">기업 도입 상세 · 8주 편성</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 과정 ③ 프로덕트 창업 ================= -->
+<section id="product" class="c3">
+  <div class="wrap">
+    <div class="clead c3">
+      <span class="ctag">과정 ③</span>
+      <div>
+        <h2>프로덕트 창업 과정</h2>
+        <p class="one">대부분의 실패는 “만들 줄 몰라서”가 아니라 “아무도 원하지 않는 것을 만들어서”. 검증을 먼저 하고,
+          바이브코딩·랄프 루프로 만들어 회원가입·결제까지 붙여 실제로 배포합니다.</p>
+        <div class="meta">
+          <span class="chip">대상 · 예비/1인 창업자</span>
+          <span class="chip">5일 · 8주</span>
+          <span class="chip">강의안 약 643장 (PDay1~5)</span>
+          <span class="chip">교재 약 459p</span>
+          <span class="chip">강별 실습데이터</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="parts" style="margin-top:36px">
+      <details class="part" open>
+        <summary><span class="rn">1</span><span><span class="pt">아이디어 &amp; 시장 검증</span><div class="pd"><span class="mono">PDay1</span> · 만들기 전에 팔릴지부터</div></span><span class="pl">+</span></summary>
+        <div class="body"><ol>
+          <li><span class="ln">M1</span><span class="t"><b>창업 마인드셋 &amp; 문제 발견</b> — 내 아이디어가 아니라 남의 불편에서</span></li>
+          <li><span class="ln">M2</span><span class="t"><b>시장·경쟁·차별점</b> — 차별점을 한 문장으로</span></li>
+          <li><span class="ln">M3</span><span class="t"><b>검증 — 스모크 테스트</b> — 만들기 전에 수요 확인</span></li>
+        </ol></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">2</span><span><span class="pt">MVP &amp; 바이브코딩</span><div class="pd"><span class="mono">PDay2</span> · 성공기준부터 적고 구현</div></span><span class="pl">+</span></summary>
+        <div class="body"><ol>
+          <li><span class="ln">M4</span><span class="t"><b>MVP 범위 &amp; 성공기준(하네스)</b></span></li>
+          <li><span class="ln">M5</span><span class="t"><b>바이브코딩 구축 — 랄프 루프</b></span></li>
+          <li><span class="ln">M6</span><span class="t"><b>회원가입 · 간편인증</b> — 로그인·OAuth·세션·비밀관리</span></li>
+        </ol></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">3</span><span><span class="pt">데이터/자동화 · 결제 · 검증배포</span><div class="pd"><span class="mono">PDay3</span> · 한 사이클 완성</div></span><span class="pl">+</span></summary>
+        <div class="body"><ol>
+          <li><span class="ln">M7</span><span class="t"><b>데이터 · 자동화 · (선택) 에이전트</b></span></li>
+          <li><span class="ln">M8</span><span class="t"><b>결제 &amp; 수익 경로</b></span></li>
+          <li><span class="ln">M9</span><span class="t"><b>검증 · 배포</b> — 로컬을 넘어 남에게 보여주기</span></li>
+        </ol></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">4</span><span><span class="pt">런칭 · 그로스 · 가격</span><div class="pd"><span class="mono">PDay4</span> · 초기 사용자 확보</div></span><span class="pl">+</span></summary>
+        <div class="body"><ol>
+          <li><span class="ln">M10</span><span class="t"><b>런칭 킷</b> — 소개 페이지·온보딩·초기 사용자 확보</span></li>
+          <li><span class="ln">M11</span><span class="t"><b>그로스 &amp; 리텐션</b></span></li>
+          <li><span class="ln">M12</span><span class="t"><b>가격 &amp; 단위경제</b></span></li>
+        </ol></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">5</span><span><span class="pt">자동화 · 스케일 · 데모데이</span><div class="pd"><span class="mono">PDay5</span> · 1인 운영과 마무리</div></span><span class="pl">+</span></summary>
+        <div class="body"><ol>
+          <li><span class="ln">M13</span><span class="t"><b>자동화 스택 &amp; 1인 운영</b></span></li>
+          <li><span class="ln">M14</span><span class="t"><b>스케일 · 법인 · 투자(선택)</b></span></li>
+          <li><span class="ln">M15</span><span class="t"><b>[최종] 데모데이</b> — 프로덕트·수익 계획 발표</span></li>
+        </ol></div>
+      </details>
+    </div>
+
+    <div class="outs">
+      <div class="o"><div class="t">산출물 01</div><p>검증 리포트(스모크 테스트)</p></div>
+      <div class="o"><div class="t">산출물 02</div><p>배포된 MVP (로그인·결제)</p></div>
+      <div class="o"><div class="t">산출물 03</div><p>런칭 킷</p></div>
+      <div class="o"><div class="t">산출물 04</div><p>데모데이 발표</p></div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:26px">
+      <a href="#apply" class="btn btn-primary sm" data-apply data-course="product">지원하기</a>
+      <a href="startup.html" class="btn btn-line sm">프로덕트 창업 상세</a>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIALS : 학습 자료 (교재·부록) -->
+<section id="materials" class="band">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><span class="no">07</span> 학습 자료 · 교재와 부록</div>
+      <h2>손에 쥐고 따라할 자료가 실제로 있습니다</h2>
+      <p>세 과정 모두 일자별 교재(docx)와 하루 100장+ 강의안(pptx), 강별 실습 데이터셋, 연속 따라하기 실습으로 구성됩니다.
+        아래는 각 과정에 실제로 준비된 자료입니다. <b style="color:var(--text)">개별 다운로드는 준비 중</b>이라, 지금은 자료 구성만 소개합니다.</p>
+    </div>
+    <div class="matwrap">
+
+      <!-- 공통 -->
+      <div class="matgrp reveal">
+        <div class="gh"><span class="gk">Common</span><span class="gt">세 과정 공통 구성</span></div>
+        <div class="gd">목표는 달라도 만드는 방식은 같습니다 — 모든 과정이 동일한 네 가지 축으로 만들어집니다.</div>
+        <div class="matlist">
+          <div class="matcard"><span class="mt">DOCX</span><div class="mb"><b>일자별 교재</b><span>Day별 서술형 교재. 강의 순서 그대로 읽고 따라할 수 있습니다.</span></div><span class="badge">제공 예정</span></div>
+          <div class="matcard"><span class="mt">PPTX</span><div class="mb"><b>강의안 (하루 100장+)</b><span>Day별 슬라이드로 개념·예시·실습·결과 화면을 촘촘히 연결합니다.</span></div><span class="badge">제공 예정</span></div>
+          <div class="matcard"><span class="mt">CSV</span><div class="mb"><b>강별 실습 데이터셋</b><span>강의마다 실제 CSV·템플릿이 Day별 폴더로 함께 제공됩니다.</span></div><span class="badge">제공 예정</span></div>
+          <div class="matcard"><span class="mt">FLOW</span><div class="mb"><b>연속 따라하기 실습</b><span>앞 강의의 산출물이 다음 강의의 입력이 되어 하나의 프로젝트로 이어집니다.</span></div><span class="badge">제공 예정</span></div>
+        </div>
+      </div>
+
+      <!-- 컨설턴트 -->
+      <div class="matgrp reveal">
+        <div class="gh"><span class="gk">Track ① · Consultant</span><span class="gt">AX 컨설턴트 양성 과정</span></div>
+        <div class="gd">Day1~10 교재·강의안, 강별 실습데이터에 더해 실무를 위한 자료가 함께 준비됩니다.</div>
+        <div class="matlist">
+          <div class="matcard"><span class="mt">DOCX</span><div class="mb"><b>사례집</b><span>발굴·진단·제안·구축·데뷔까지 실전 흐름을 사례로 정리했습니다.</span></div><span class="badge">제공 예정</span></div>
+          <div class="matcard"><span class="mt">DOCX</span><div class="mb"><b>평가 문제은행</b><span>Day별 개념·실습을 점검하는 문항 모음. 수료 평가에 활용됩니다.</span></div><span class="badge">제공 예정</span></div>
+          <div class="matcard"><span class="mt">DOCX</span><div class="mb"><b>강사 가이드</b><span>운영자가 강의를 진행할 수 있도록 흐름·시간 배분·유의점을 담았습니다.</span></div><span class="badge">제공 예정</span></div>
+          <div class="matcard"><span class="mt">DOCX</span><div class="mb"><b>부록 실무 템플릿 워크북</b><span>상담대본·진단서·제안서·SOW·검증리포트 등 산출물 템플릿 팩.</span></div><span class="badge">제공 예정</span></div>
+        </div>
+      </div>
+
+      <!-- 챔피언 -->
+      <div class="matgrp g2 reveal">
+        <div class="gh"><span class="gk">Track ② · Champion</span><span class="gt">기업 AX 챔피언 과정</span></div>
+        <div class="gd">CDay1~5 교재·강의안, 강별 실습데이터에 더해 운영·평가 자료가 함께 준비됩니다.</div>
+        <div class="matlist">
+          <div class="matcard"><span class="mt">DOCX</span><div class="mb"><b>사례집</b><span>부서 진단부터 실행 청사진 발표까지, 사내 내재화 사례를 정리했습니다.</span></div><span class="badge">제공 예정</span></div>
+          <div class="matcard"><span class="mt">DOCX</span><div class="mb"><b>평가 문제은행</b><span>CDay별 학습 목표를 점검하는 문항 모음.</span></div><span class="badge">제공 예정</span></div>
+          <div class="matcard"><span class="mt">DOCX</span><div class="mb"><b>강사 가이드</b><span>5일 집합 · 8주 운영을 진행하기 위한 운영자용 가이드.</span></div><span class="badge">제공 예정</span></div>
+        </div>
+      </div>
+
+      <!-- 프로덕트 -->
+      <div class="matgrp g3 reveal">
+        <div class="gh"><span class="gk">Track ③ · Product</span><span class="gt">프로덕트 창업 과정</span></div>
+        <div class="gd">PDay1~5 교재·강의안, 강별 실습데이터에 더해 창업 실무 자료가 함께 준비됩니다.</div>
+        <div class="matlist">
+          <div class="matcard"><span class="mt">DOCX</span><div class="mb"><b>사례집</b><span>아이디어 검증부터 배포·데모데이까지, 1인 창업 사례를 정리했습니다.</span></div><span class="badge">제공 예정</span></div>
+          <div class="matcard"><span class="mt">DOCX</span><div class="mb"><b>평가 문제은행</b><span>PDay별 핵심 개념·실습을 점검하는 문항 모음.</span></div><span class="badge">제공 예정</span></div>
+          <div class="matcard"><span class="mt">DOCX</span><div class="mb"><b>강사 가이드</b><span>5일 · 8주 과정을 진행하기 위한 운영자용 가이드.</span></div><span class="badge">제공 예정</span></div>
+        </div>
+      </div>
+
+    </div>
+    <p class="matnote">※ 위 자료는 실제 제작·보관 중인 파일 구성입니다. 개별 다운로드 링크는 기수 개설 시 수강생에게 제공되며,
+      사전 열람이 필요하시면 <a href="#apply" data-apply style="color:var(--accent);font-weight:700">문의</a>해 주세요.</p>
+  </div>
+</section>
+
 <!-- CTA -->
 <section id="apply">
   <div class="wrap">
     <div class="cta">
-      <div class="eyebrow" style="color:#cfe0ff;justify-content:center">모드다 · 1기 알파 모집</div>
-      <h2 style="margin-top:14px">이론이 아니라, <span class="a">데뷔</span>로 증명합니다.</h2>
-      <p>정원은 인터뷰로 선발합니다. 실전에 진심인 분을 찾습니다.</p>
+      <div class="eyebrow" style="color:#cfe0ff;justify-content:center">모두다 AX 아카데미 · 1기 알파 모집</div>
+      <h2 style="margin-top:14px">듣기만 하는 교육은, <span class="a">여기 없습니다.</span></h2>
+      <p>세 과정 모두 인터뷰로 선발합니다. 지원 시 관심 과정을 선택해 주세요.</p>
       <div class="tline">
-        <div class="tc"><div class="d tnum">~ 08/02</div><div class="t">얼리버드 등록</div></div>
-        <div class="tc"><div class="d tnum">~ 08/09</div><div class="t">본 등록 마감</div></div>
-        <div class="tc"><div class="d tnum">08/10</div><div class="t">커리큘럼 시작</div></div>
-        <div class="tc"><div class="d">5주 후</div><div class="t">해커톤 · 데뷔</div></div>
+        <div class="tc"><div class="d">과정 ①</div><div class="t">AX 컨설턴트</div></div>
+        <div class="tc"><div class="d">과정 ②</div><div class="t">기업 AX 챔피언</div></div>
+        <div class="tc"><div class="d">과정 ③</div><div class="t">프로덕트 창업</div></div>
       </div>
       <div class="row">
         <a href="#apply" class="btn btn-white" data-apply>지원서 작성하기</a>
-        <a href="#curr" class="btn btn-dim">커리큘럼 다시 보기</a>
+        <a href="#programs" class="btn btn-dim">3개 과정 다시 보기</a>
       </div>
     </div>
   </div>
@@ -550,10 +1048,12 @@
   <div class="wrap">
     <div class="brand">
       <span class="m"><svg width="18" height="18" viewBox="0 0 20 20"><circle cx="4" cy="6" r="2.3" fill="#fff"/><circle cx="15.5" cy="4.5" r="2.3" fill="#fff"/><circle cx="12" cy="15.5" r="2.3" fill="#fff"/><path d="M4 6 15.5 4.5M15.5 4.5 12 15.5M4 6l8 9.5" stroke="#fff" stroke-width="1.4" fill="none" opacity=".85"/></svg></span>
-      <div>모드다 · MODE-DA<small>AX 컨설턴트 양성 과정 · Deep-Twin</small></div>
+      <div>모두다 · MODE-DA<small>AX 아카데미 · 3개 과정</small></div>
     </div>
-    <p class="fine">이론이 아니라 실전으로 데뷔시키는 AX 컨설턴트 양성 과정. 컨설팅 역량과 딥트윈 구축 역량을 함께 길러,
-      실제 고객 프로젝트와 해커톤으로 마무리합니다. 일정·정원은 기수 사정에 따라 변동될 수 있습니다.</p>
+    <p class="fine">AX 컨설턴트 · 기업 AX 챔피언 · 프로덕트 창업 세 과정을 운영하는 모두다 AX 아카데미.
+      세 과정 모두 하루 100장+ 강의안과 강별 실습데이터, 앞 산출물이 다음 입력이 되는 연속 따라하기로 진행합니다.
+      일정·정원·구성은 기수 사정에 따라 변동될 수 있습니다.</p>
+    <p class="fine"><a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a> · 운영 주체 — 사업자 등록 준비 중</p>
   </div>
 </footer>
 
@@ -563,7 +1063,14 @@
     <button class="x" id="mx" aria-label="닫기">✕</button>
     <div id="mform">
       <h3 id="mtitle">1기 알파 지원하기</h3>
-      <p class="lead">인터뷰 선발 과정입니다. 아래를 남겨 주시면 접수 후 안내드립니다.</p>
+      <p class="lead">현재 <b>1기 알파 모집 중</b>입니다(수시 접수). AX 컨설턴트 과정은 인터뷰 선발제이며,
+      기수 시작일은 접수 후 개별 안내드립니다.</p>
+      <div class="fld"><label>관심 과정 <span class="req">*</span></label>
+        <select id="i-course">
+          <option>AX 컨설턴트 양성 과정</option>
+          <option>기업 AX 챔피언 과정</option>
+          <option>프로덕트 창업 과정</option>
+        </select></div>
       <div class="fld" id="f-name"><label>이름 <span class="req">*</span></label>
         <input type="text" id="i-name" placeholder="홍길동" autocomplete="name"><div class="err">이름을 입력해 주세요.</div></div>
       <div class="fld" id="f-contact"><label>이메일 또는 연락처 <span class="req">*</span></label>
@@ -579,11 +1086,13 @@
       <p class="fine">제출 시 개인정보는 선발 안내 목적에만 사용됩니다.</p>
     </div>
     <div class="done" id="mdone" style="display:none">
-      <div class="ic">✓</div>
-      <h3>지원이 접수되었습니다</h3>
-      <p>검토 후 인터뷰 안내를 연락드리겠습니다. 감사합니다.</p>
+      <div class="ic">✉</div>
+      <h3>메일로 보내 주세요</h3>
+      <p>이 사이트에는 아직 전송 기능이 연결돼 있지 않습니다. 아래 내용을 그대로 복사해
+        메일로 보내 주시면 접수됩니다. 입력하신 내용은 어디에도 저장되지 않았습니다.</p>
       <div class="sum" id="msum"></div>
-      <button class="btn btn-primary submit" id="mclose2">확인</button>
+      <a class="btn btn-primary submit" id="mmail" href="#">이 내용으로 메일 보내기</a>
+      <button class="btn btn-line submit" id="mclose2">닫기</button>
     </div>
   </div>
 </div>
@@ -601,7 +1110,11 @@
         form=document.getElementById('mform'), done=document.getElementById('mdone'),
         sum=document.getElementById('msum'), submit=document.getElementById('msubmit'),
         close2=document.getElementById('mclose2');
-    function open(e){ if(e)e.preventDefault(); form.style.display='block'; done.style.display='none';
+    var CMAP={consultant:'AX 컨설턴트 양성 과정',champion:'기업 AX 챔피언 과정',product:'프로덕트 창업 과정'};
+    function open(e){ if(e)e.preventDefault();
+      var c=e&&e.currentTarget&&e.currentTarget.getAttribute&&e.currentTarget.getAttribute('data-course');
+      if(c&&CMAP[c]){var sel=document.getElementById('i-course'); if(sel) sel.value=CMAP[c];}
+      form.style.display='block'; done.style.display='none';
       ov.classList.add('on'); document.body.style.overflow='hidden'; setTimeout(function(){document.getElementById('i-name').focus();},60); }
     function close(){ ov.classList.remove('on'); document.body.style.overflow=''; }
     document.querySelectorAll('[data-apply]').forEach(function(el){ el.addEventListener('click',open); });
@@ -615,10 +1128,22 @@
       var b1=bad('f-name',!name), b2=bad('f-contact',!contact);
       if(b1||b2) return;
       var role=document.getElementById('i-role').value;
+      var course=document.getElementById('i-course').value;
       var motiv=document.getElementById('i-motiv').value.trim();
       sum.innerHTML='<b>'+name.replace(/</g,'&lt;')+'</b> · '+contact.replace(/</g,'&lt;')+'<br>'+
+        '지원 과정: <b>'+course.replace(/</g,'&lt;')+'</b><br>'+
         role+(motiv?('<br>“'+motiv.replace(/</g,'&lt;')+'”'):'');
-      // 실제 전송 엔드포인트가 연결되면 여기서 fetch/폼 제출로 대체하세요.
+      // 전송 엔드포인트가 없다. 보내지 않았으면서 "접수됐다"고 말하지 않는다 —
+      // 대신 입력한 내용을 그대로 담은 메일 링크를 만들어 준다. 죽은 버튼을 남기지 않는다.
+      // 서버가 붙으면 이 자리에서 fetch 로 바꾸고 아래 메일 링크를 지운다.
+      var body = name + ' · ' + contact + '\n지원 과정: ' + course + '\n' + role +
+                 (motiv ? ('\n\n지원 동기\n' + motiv) : '');
+      var mail = document.getElementById('mmail');
+      if (mail) {
+        mail.href = 'mailto:sangkeun.jo@gmail.com?subject=' +
+          encodeURIComponent('[모두다] ' + course + ' 지원 — ' + name) +
+          '&body=' + encodeURIComponent(body);
+      }
       form.style.display='none'; done.style.display='block';
     });
   })();
@@ -668,6 +1193,20 @@
     seed();size();draw();if(!reduce)requestAnimationFrame(loop);
     window.addEventListener('resize',function(){size();draw();});
   })();
+  // 섹션 진입 페이드 (IntersectionObserver)
+  (function(){
+    var els=document.querySelectorAll('.reveal'); if(!els.length) return;
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)){
+      els.forEach(function(el){el.classList.add('in');}); return;
+    }
+    var io=new IntersectionObserver(function(ents){
+      ents.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    },{threshold:.14,rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  })();
 </script>
 
 <script src="assets/site.js" defer></script>
+<script src="assets/nav.js" defer></script>
+</body>
+</html>

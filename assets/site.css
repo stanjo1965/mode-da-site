@@ -1,4 +1,4 @@
-/* 모드다 AX 컨설턴트 사이트 공용 스타일 — landing.html의 디자인 토큰을 그대로 따른다. */
+/* 모두다 AX 컨설턴트 사이트 공용 스타일 — landing.html의 디자인 토큰을 그대로 따른다. */
 :root{
   --blue:#3182F6; --blue-press:#1B64DA; --blue-weak:#E8F3FF;
   --amber:#F5A524; --amber-weak:#FFF3DE;
@@ -88,7 +88,14 @@ section{padding:76px 0}
 .grid{display:grid;gap:16px;margin-top:36px}
 .g2{grid-template-columns:repeat(2,1fr)}
 .g3{grid-template-columns:repeat(3,1fr)}
-@media(max-width:900px){.g3{grid-template-columns:1fr}.g2{grid-template-columns:1fr}}
+/* 4칸 — 플랫폼의 4단계(실행·연동)에 쓴다. 정의가 없으면 한 줄로 뭉개진다. */
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:1100px){.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.g3{grid-template-columns:1fr}.g2{grid-template-columns:1fr}.g4{grid-template-columns:1fr}}
+/* 섹션 아래 단서 한 줄 — 확인한 것과 확인 못 한 것을 구분해 적는 자리 */
+.note{margin-top:26px;padding:16px 20px;border-left:3px solid var(--accent);
+      background:var(--band);border-radius:0 var(--r) var(--r) 0;
+      color:var(--text2);font-size:14.5px;font-weight:500;line-height:1.75}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--shadow-sm)}
 .card h3{font-size:21px} .card .k{font-size:12.5px;font-weight:800;text-transform:uppercase;color:var(--accent);letter-spacing:.02em}
 .card p{margin-top:10px;color:var(--text2);font-size:15.5px;font-weight:500}
@@ -129,12 +136,13 @@ details.part li .t b{color:var(--text);font-weight:700}
 .fld{margin-top:18px}
 .fld label{display:block;font-size:13.5px;font-weight:700;color:var(--text2);margin-bottom:7px}
 .fld .req{color:var(--red)}
-.fld input,.fld select{width:100%;font:inherit;font-size:15.5px;padding:13px 14px;border-radius:11px;
+.fld input,.fld select,.fld textarea{width:100%;font:inherit;font-size:15.5px;padding:13px 14px;border-radius:11px;
   border:1.5px solid var(--line);background:var(--bg);color:var(--text)}
-.fld input:focus,.fld select:focus{outline:none;border-color:var(--accent)}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--accent)}
+.fld textarea{resize:vertical;min-height:96px}
 .fld .hint{font-size:12.5px;color:var(--text3);margin-top:6px;font-weight:500}
 .fld .err{display:none;font-size:12.5px;color:var(--red);margin-top:6px;font-weight:600}
-.fld.bad input{border-color:var(--red)} .fld.bad .err{display:block}
+.fld.bad input,.fld.bad textarea{border-color:var(--red)} .fld.bad .err{display:block}
 .msg{display:none;margin-top:18px;padding:13px 15px;border-radius:11px;font-size:14.5px;font-weight:600}
 .msg.on{display:block}
 .msg.ok{background:rgba(18,184,134,.12);color:var(--green)}
@@ -142,6 +150,30 @@ details.part li .t b{color:var(--text);font-weight:700}
 .authalt{margin-top:20px;text-align:center;font-size:14.5px;color:var(--text3);font-weight:500}
 .authalt a{color:var(--accent);font-weight:700}
 .fine{font-size:12.5px;color:var(--text3);line-height:1.6;font-weight:500}
+
+/* 도입 상담 — 정적 배포에서도 메일 앱으로 신청 내용을 전달한다. */
+.consult-intro{margin-bottom:18px}
+.consult-form{margin-top:18px;padding:30px;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r);box-shadow:var(--shadow-sm)}
+.consult-form-head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:4px}
+.consult-form-head .k{font-size:12.5px;font-weight:800;letter-spacing:.08em;color:var(--accent)}
+.consult-form-head h3{font-size:25px;margin-top:5px}
+.consult-form-head p{margin-top:7px;color:var(--text3);font-size:14.5px}
+.consult-email{font-family:var(--mono);font-size:13px;color:var(--accent);font-weight:700;
+  padding:9px 12px;border-radius:10px;background:var(--accent-weak);white-space:nowrap}
+.consult-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.consult-wide{grid-column:1/-1}
+.consult-consent{display:flex;align-items:flex-start;gap:9px;margin-top:18px;color:var(--text2);font-size:13.5px;font-weight:600}
+.consult-consent input{margin-top:3px;accent-color:var(--accent)}
+.consult-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:20px}
+.consult-actions .fine{max-width:62ch}
+@media(max-width:700px){
+  .consult-form{padding:22px}
+  .consult-form-head{display:block}
+  .consult-email{display:inline-block;margin-top:13px}
+  .consult-grid{grid-template-columns:1fr}
+  .consult-wide{grid-column:auto}
+}
 
 /* mypage */
 .mycards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
@@ -156,3 +188,65 @@ details.part li .t b{color:var(--text);font-weight:700}
 footer{padding:46px 0 60px;border-top:1px solid var(--line);background:var(--band)}
 footer .wrap{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;align-items:flex-start}
 footer .fine{max-width:60ch}
+
+/* ── 솔루션 드롭다운 + 좁은 화면 메뉴 ────────────────────────────────
+   내비의 '솔루션'은 목록 페이지로 한 번 더 들어가게 하지 않고 여섯 개를 한 번에 펼친다.
+   데스크톱은 호버·포커스로 열고, 좁은 화면은 버거 메뉴 안에서 아코디언으로 편다. */
+.nav-drop{position:relative;display:inline-flex}
+.nav-drop-btn{font:inherit;font-size:14.5px;font-weight:700;color:var(--text2);background:none;border:0;padding:0;
+  cursor:pointer;display:inline-flex;align-items:center;gap:7px;line-height:inherit}
+.nav-drop-btn:hover,.nav-drop-btn.on,.nav-drop.open .nav-drop-btn{color:var(--accent)}
+.nav-drop-btn:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:5px}
+.nav-drop-btn .caret{width:6px;height:6px;border-right:1.7px solid currentColor;border-bottom:1.7px solid currentColor;
+  transform:rotate(45deg) translate(-1px,-1px);opacity:.55;transition:transform .16s,opacity .16s}
+.nav-drop.open .nav-drop-btn .caret{transform:rotate(-135deg) translate(-1px,-1px);opacity:1}
+
+.sol-panel{position:absolute;top:calc(100% + 15px);left:50%;transform:translateX(-50%) translateY(-6px);
+  width:min(716px,calc(100vw - 40px));background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r);box-shadow:var(--shadow);padding:10px;
+  opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .16s ease,transform .16s ease,visibility .16s;z-index:80}
+.nav-drop.open .sol-panel{opacity:1;visibility:visible;pointer-events:auto;transform:translateX(-50%) translateY(0)}
+.sol-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.sol-item{display:grid;grid-template-columns:auto 1fr auto;align-items:start;gap:11px;padding:12px 13px;
+  border-radius:var(--r-sm);color:inherit;transition:background .14s}
+.sol-item:hover,.sol-item:focus-visible{background:var(--bg)}
+.sol-item:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.sol-code{font-family:var(--mono);font-size:11.5px;font-weight:800;letter-spacing:.04em;color:var(--accent);
+  background:var(--accent-weak);border-radius:var(--r-chip);padding:3px 9px;margin-top:2px}
+.sol-text{display:grid;gap:2px;min-width:0}
+.sol-text strong{font-size:14.5px;font-weight:800;letter-spacing:-.025em;line-height:1.32;color:var(--text)}
+.sol-text em{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--text3);letter-spacing:.02em}
+.sol-text small{font-size:12.5px;line-height:1.5;color:var(--text2);font-weight:500;word-break:keep-all}
+.sol-arrow{color:var(--text3);font-size:13px;margin-top:3px;transition:transform .14s,color .14s}
+.sol-item:hover .sol-arrow{transform:translate(2px,-2px);color:var(--accent)}
+.sol-all{display:block;margin-top:4px;padding:12px 13px 4px;border-top:1px solid var(--line);
+  font-size:13.5px;font-weight:700;color:var(--accent)}
+.sol-all:hover{text-decoration:underline}
+
+.burger{display:none;width:38px;height:38px;border-radius:11px;border:1px solid var(--line);background:var(--surface);
+  cursor:pointer;padding:0;place-items:center;align-content:center;gap:4px}
+.burger .bl{display:block;width:16px;height:1.8px;background:var(--text2);border-radius:2px;
+  transition:transform .18s,opacity .18s}
+.burger.is-open .bl:nth-child(1){transform:translateY(5.8px) rotate(45deg)}
+.burger.is-open .bl:nth-child(2){opacity:0}
+.burger.is-open .bl:nth-child(3){transform:translateY(-5.8px) rotate(-45deg)}
+
+/* landing.html 은 head 안에 같은 선택자를 다시 적어 둔 인라인 style 이 있다.
+   그래서 좁은 화면 규칙은 header.bar 를 앞에 붙여 우선순위를 확보한다. */
+@media(max-width:880px){
+  .burger{display:grid;grid-auto-flow:row}
+  header.bar nav.links{display:none;position:absolute;top:66px;left:0;right:0;z-index:75;
+    flex-direction:column;align-items:stretch;gap:0;background:var(--band);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:6px 26px 18px;max-height:calc(100vh - 66px);overflow-y:auto}
+  header.bar nav.links.open{display:flex}
+  header.bar nav.links > a{padding:13px 2px;border-bottom:1px solid var(--line)}
+  header.bar .nav-drop{display:block;width:100%}
+  header.bar .nav-drop-btn{width:100%;justify-content:space-between;padding:13px 2px;border-bottom:1px solid var(--line)}
+  header.bar .sol-panel{position:static;transform:none;width:100%;box-shadow:none;border:0;border-radius:0;
+    padding:2px 0 8px;display:none;opacity:1;visibility:visible;pointer-events:auto}
+  header.bar .nav-drop.open .sol-panel{display:block;transform:none}
+  header.bar .sol-grid{grid-template-columns:1fr}
+  header.bar .sol-item{padding:10px 2px}
+  header.bar .sol-all{padding-left:2px}
+}

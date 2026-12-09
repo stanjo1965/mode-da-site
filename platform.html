@@ -1,23 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AX Platform · 모드다 MODE-DA</title>
+<title>AX Platform · 모두다 MODE-DA</title>
 <meta name="description" content="온톨로지 8모듈과 검증된 공통모듈 위에서 도메인만 새로 만듭니다. 3단계 플랫폼 프로세스와 딥트윈 8 STEP.">
+<link rel="canonical" href="platform.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='4' fill='%230f172a'/%3E%3Ccircle cx='4.5' cy='6' r='2' fill='%23fff'/%3E%3Ccircle cx='15' cy='4.8' r='2' fill='%23fff'/%3E%3Ccircle cx='11.5' cy='15' r='2' fill='%23fff'/%3E%3Cpath d='M4.5 6 15 4.8M15 4.8 11.5 15M4.5 6l7 9' stroke='%23fff' stroke-width='1.2' fill='none' opacity='.85'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두다 MODE-DA">
+<meta property="og:title" content="AX Platform · 모두다 MODE-DA">
+<meta property="og:description" content="온톨로지 8모듈과 검증된 공통모듈 위에서 도메인만 새로 만듭니다. 3단계 플랫폼 프로세스와 딥트윈 8 STEP.">
+<meta property="og:image" content="assets/og-cover.svg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AX Platform · 모두다 MODE-DA">
+<meta name="twitter:description" content="온톨로지 8모듈과 검증된 공통모듈 위에서 도메인만 새로 만듭니다. 3단계 플랫폼 프로세스와 딥트윈 8 STEP.">
+<meta name="twitter:image" content="assets/og-cover.svg">
+<meta name="theme-color" content="#0f172a">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/concept.css">
-
+</head>
+<body>
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="index.html">
       <span class="m"><svg width="18" height="18" viewBox="0 0 20 20"><circle cx="4" cy="6" r="2.3" fill="#fff"/><circle cx="15.5" cy="4.5" r="2.3" fill="#fff"/><circle cx="12" cy="15.5" r="2.3" fill="#fff"/><path d="M4 6 15.5 4.5M15.5 4.5 12 15.5M4 6l8 9.5" stroke="#fff" stroke-width="1.4" fill="none" opacity=".85"/></svg></span>
-      <div>모드다 <span style="color:var(--text3)">MODE-DA</span><small>AI 전환 플랫폼</small></div>
+      <div>모두다 <span style="color:var(--text3)">MODE-DA</span><small>AI 전환 플랫폼</small></div>
     </a>
-    <nav class="links">
+    <nav class="links" id="navLinks">
       <a href="philosophy.html">사상</a><a href="platform.html" class="on">플랫폼</a>
-      <a href="landing.html">교육</a><a href="courses.html">과정 비교</a><a href="index.html#contact">도입 문의</a>
+      <div class="nav-drop" id="navDrop">
+      <button class="nav-drop-btn" id="solBtn" type="button" aria-expanded="false" aria-controls="solPanel" data-href="solutions.html">솔루션 <span class="caret" aria-hidden="true"></span></button>
+      <div class="sol-panel" id="solPanel" role="group" aria-label="솔루션 목록">
+        <div class="sol-grid">
+        <a class="sol-item" href="solution-grounded-knowledge-base.html">
+          <span class="sol-code">S1</span>
+          <span class="sol-text"><strong>근거 있는 지식 기반</strong><em>Grounded Knowledge Base</em><small>출처 없는 답을 하지 않는 지식 기반을 만듭니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-agent-operations.html">
+          <span class="sol-code">S2</span>
+          <span class="sol-text"><strong>AI 운영센터 — 실행하는 AI 조직</strong><em>Agent Operations</em><small>답변이 아니라 실행까지, 사람 승인을 거쳐 갑니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-business-ontology-layer.html">
+          <span class="sol-code">S3</span>
+          <span class="sol-text"><strong>업무 온톨로지 계층</strong><em>Business Ontology Layer</em><small>데이터를 옮기는 게 아니라 업무 객체로 다시 세웁니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-owned-erp.html">
+          <span class="sol-code">S4</span>
+          <span class="sol-text"><strong>소유하는 맞춤 ERP</strong><em>Owned ERP</em><small>업무를 ERP에 맞추지 않습니다. ERP를 업무에 맞춥니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-continuous-modernization.html">
+          <span class="sol-code">S5</span>
+          <span class="sol-text"><strong>무중단 현대화</strong><em>Continuous Modernization</em><small>레거시를 멈추지 않은 채, 모듈 하나씩 바꿉니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-knowledge-compounding.html">
+          <span class="sol-code">S6</span>
+          <span class="sol-text"><strong>지식 복리</strong><em>Knowledge Compounding</em><small>한 일이 다음 일을 빠르게 만듭니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        </div>
+        <a class="sol-all" href="solutions.html">솔루션 전체 보기 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+      <a href="assessment.html">진단</a><a href="landing.html">교육</a><a href="courses.html">과정 비교</a><a href="index.html#contact">도입 문의</a>
     </nav>
     <div class="navr">
       <button class="tg" id="tg" title="테마 전환" aria-label="테마 전환">◐</button>
       <span class="authbox" data-auth-slot></span>
+      <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navLinks"><span class="bl" aria-hidden="true"></span><span class="bl" aria-hidden="true"></span><span class="bl" aria-hidden="true"></span></button>
     </div>
   </div>
 </header>
@@ -137,10 +193,83 @@
 </section>
 
 <!-- 온톨로지 8모듈 -->
+<!-- 선언형 생성 (AX DSL) — 설계문서의 첫 개발 목표 -->
+<section id="dsl" class="band">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><span class="no">03</span> 선언</div>
+      <h2>업무 하나를 적으면<br>시스템 한 벌이 만들어집니다</h2>
+      <p>화면을 하나씩 짜는 대신 <strong>업무를 선언</strong>합니다. 무엇을 다루는 일이고, 어떤 값이 필요하고,
+        누가 무엇을 할 수 있는지를 적으면 — 데이터베이스부터 테스트까지 함께 생성됩니다.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><div class="k">무엇을 적나</div><h3>업무 한 장</h3>
+        <p>이름·다루는 값·상태·권한·남길 기록. 개발 언어가 아니라 업무 언어로 적습니다.</p>
+        <ul><li>다루는 값과 필수 여부</li><li>업무 상태와 바뀌는 순서</li><li>누가 만들고 누가 승인하나</li></ul></div>
+      <div class="card"><div class="k">무엇이 나오나</div><h3>일곱 가지</h3>
+        <p>사람이 손으로 맞추던 것들이 한 번에 나옵니다. 서로 어긋날 자리가 없습니다.</p>
+        <ul><li>데이터베이스 · 이력 관리</li><li>조회·등록·수정 기능과 화면</li><li>입력 검증 · 권한 · 감사 기록</li><li>업무 이벤트 · 검증 테스트</li></ul></div>
+      <div class="card"><div class="k">왜 중요한가</div><h3>어긋남이 없어집니다</h3>
+        <p>화면과 데이터와 권한을 따로 만들면 반드시 어긋납니다. 한 곳에서 나오면 그 어긋남이 사라집니다.</p>
+        <ul><li>고칠 때도 선언만 고칩니다</li><li>손댄 곳은 덮어쓰지 않고 알립니다</li><li>바뀐 내역이 그대로 남습니다</li></ul></div>
+    </div>
+    <p class="note">현재 상태 — 선언 한 장으로 데이터베이스·기능·화면·이벤트·권한·감사·테스트가 생성되는 것을
+      내부 검증까지 마쳤습니다(계약 검사 32건 통과, 2026-08). 고객 프로젝트 적용은 진단에서 범위를 정합니다.</p>
+  </div>
+</section>
+
+<!-- 실행 체계 — 이벤트 · 규칙 · 승인 · 감사 -->
+<section id="exec">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><span class="no">04</span> 실행</div>
+      <h2>바뀌면 알아서 움직이고,<br>위험한 것만 사람이 정합니다</h2>
+      <p>사람이 조회해서 발견하는 방식은 늦습니다. 값이 바뀌는 순간 규칙이 판단하고,
+        판단이 필요한 것만 <strong>승인함</strong>으로 올라옵니다. 그리고 한 일은 전부 남습니다.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card"><div class="k">01 이벤트</div><h3>바뀌면 남습니다</h3>
+        <p>수주가 들어오고, 재고가 줄고, 검사가 떨어지는 순간이 기록으로 남아 다음 동작을 부릅니다.</p></div>
+      <div class="card"><div class="k">02 규칙</div><h3>확정 판단은 규칙이</h3>
+        <p>안전재고 미달, 승인한도 초과, 납기 위험 — 정해진 판단은 AI가 아니라 규칙이 합니다. 근거를 함께 돌려줍니다.</p></div>
+      <div class="card"><div class="k">03 승인</div><h3>위험한 것만 사람이</h3>
+        <p>확실한 것은 그대로, 애매한 것은 승인함으로, 어려운 것은 담당자에게. 쓰기는 승인 없이 실행되지 않습니다.</p></div>
+      <div class="card"><div class="k">04 감사</div><h3>고치면 드러납니다</h3>
+        <p>기록을 사슬로 엮어 둡니다. 한 줄만 바꿔도 그 뒤가 전부 어긋나 <strong>변조가 드러납니다</strong>.</p></div>
+    </div>
+    <p class="note">일반적인 시스템 로그는 지우거나 고쳐도 알기 어렵습니다. 사슬로 엮으면 확인할 수 있습니다 —
+      내부 검증에서 기록 한 줄을 직접 고쳐 보고 어느 지점에서 어긋났는지 잡아내는 것까지 확인했습니다.</p>
+  </div>
+</section>
+
+<!-- 연동 계층 -->
+<section id="connect" class="band">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><span class="no">05</span> 연동</div>
+      <h2>이미 쓰는 시스템을<br>버리지 않습니다</h2>
+      <p>연동은 프로젝트마다 새로 짜는 일회성 개발이 아니라 <strong>플랫폼이 계속 유지하는 계층</strong>입니다.
+        네 단계를 같은 방식으로 지나갑니다.</p>
+    </div>
+    <div class="grid g4">
+      <div class="card"><div class="k">01 수집</div><h3>어떤 형태든</h3>
+        <p>연결 창구가 있으면 그것으로, 없으면 파일·화면 자동화로. 오래된 데이터베이스와 엑셀, 백업 파일까지.</p></div>
+      <div class="card"><div class="k">02 정규화</div><h3>말을 통일합니다</h3>
+        <p>거래처·품목·계정 표기가 시스템마다 다릅니다. 우리 업무 어휘 하나로 맞춥니다.</p></div>
+      <div class="card"><div class="k">03 동기화</div><h3>흐름으로 잇습니다</h3>
+        <p>주문·재고·정산의 상태 변화를 한 줄기 이벤트로 만들어 뒤 공정이 바로 반응합니다.</p></div>
+      <div class="card"><div class="k">04 통제</div><h3>품질을 유지합니다</h3>
+        <p>권한·기록·예외 검수를 붙입니다. 들어온 건수를 상대 시스템이 말한 건수와 대조합니다.</p></div>
+    </div>
+    <p class="note">연동 대상은 진단에서 확정합니다. 저희가 <strong>실제로 붙여 본 것</strong>과
+      새로 붙여야 하는 것을 항목별로 나눠 드립니다 — 해 본 적 없는 것을 해 봤다고 적지 않습니다.</p>
+  </div>
+</section>
+
 <section id="ont" class="band">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow"><span class="no">03</span> 표준 어휘</div>
+      <div class="eyebrow"><span class="no">06</span> 표준 어휘</div>
       <h2>온톨로지 8모듈 —<br>매번 용어를 새로 정하지 않습니다</h2>
       <p>업종이 달라도 기업 업무의 뼈대는 반복됩니다. 우리는 그 뼈대를 여덟 모듈의 표준 어휘로 갖고 있고,
         고객 프로젝트에서는 고객 용어를 여기에 매핑하는 것부터 시작합니다.</p>
@@ -180,7 +309,7 @@
 <section id="proc">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow"><span class="no">04</span> 구축 프로세스</div>
+      <div class="eyebrow"><span class="no">07</span> 구축 프로세스</div>
       <h2>3단계 — 자립 세팅 →<br>공통모듈 상속 → 신규 모듈 구축</h2>
       <p>신규 구축이든 레거시 현대화든 같은 순서를 따릅니다. 순서를 지키면 세 번째 단계에서만 새 코드가 나오고,
         앞의 두 단계는 반복 가능한 세팅 작업이 됩니다.</p>
@@ -215,7 +344,7 @@
 <section id="twin" class="band">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow"><span class="no">05</span> 구축 방법론</div>
+      <div class="eyebrow"><span class="no">08</span> 구축 방법론</div>
       <h2>딥트윈 8 STEP —<br>각 단계가 납품물로 끝납니다</h2>
       <p>중간에 예산이 멈춰도 고객에게 남는 것이 있도록 설계했습니다. STEP 0에서 실을 꿰고,
         STEP 1~8에서 그 실 위에 시스템을 세웁니다.</p>
@@ -243,7 +372,7 @@
 <section id="verify">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow"><span class="no">06</span> 검증</div>
+      <div class="eyebrow"><span class="no">09</span> 검증</div>
       <h2>3중 게이트를 통과해야 “완료”입니다</h2>
       <p>“돌아갑니다”는 완료가 아닙니다. 기계가 검사하고, 사람이 실제로 써 보고, 고객이 수용해야 완료입니다.</p>
     </div>
@@ -267,10 +396,48 @@
 </section>
 
 <!-- 재사용 효과 -->
+<!-- 자주 받는 질문 — 불리한 것부터 -->
+<section id="faq">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><span class="no">10</span> 질문</div>
+      <h2>불편한 질문부터<br>먼저 답해 두겠습니다</h2>
+      <p>계약 직전에 걸리는 질문들입니다. 나중에 듣는 것보다 지금 읽고 판단하시는 편이 낫습니다.</p>
+    </div>
+    <div class="grid g2">
+      <div class="card"><div class="k">01 종속</div><h3>결국 여러분께 묶이는 것 아닙니까</h3>
+        <p>시스템·데이터·소스코드는 고객사 소유이고, 고객사 클라우드 계정 안에 만듭니다.
+          간단한 변경은 고객사가 직접 하실 수 있게 넘겨 드리는 것을 목표로 설계합니다.
+          다만 <b>완전한 자립까지는 시간이 걸립니다</b> — 처음부터 된다고 말씀드리지 않습니다.</p></div>
+      <div class="card"><div class="k">02 비용</div><h3>도입 후 추가 비용이 있습니까</h3>
+        <p>사용자 수에 따라 매달 내는 라이선스 비용은 없습니다.
+          다만 <b>클라우드 사용료·AI 모델 사용료·외부 솔루션·운영 지원·추가 개발은 별도</b>입니다.
+          진단 단계에서 어느 항목이 얼마나 드는지 항목별로 정리해 드립니다.</p></div>
+      <div class="card"><div class="k">03 인력</div><h3>내부에 개발자가 없습니다</h3>
+        <p>두 가지로 받습니다 — 담당자용 운영 교육, 그리고 유지보수·확장 지원.
+          없는 상태로도 운영되도록 만들지만, <b>업무를 아는 담당자 한 분은 반드시 필요합니다.</b>
+          그분 없이는 무엇을 만들지 정할 수 없습니다.</p></div>
+      <div class="card"><div class="k">04 범위</div><h3>전부 만들어 주시는 겁니까</h3>
+        <p>아닙니다. <b>덮이는 범위와 새로 짓는 범위를 먼저 가릅니다.</b>
+          로그인·권한·기본 화면·결재·다국어·기록은 이미 있는 것을 씁니다.
+          그 회사에만 있는 업무 규칙과 계산, 기존 시스템과 주고받는 부분에만 기간과 비용이 듭니다.</p></div>
+      <div class="card"><div class="k">05 시작</div><h3>어디부터 손대야 할지 모르겠습니다</h3>
+        <p>그래서 <b>진단 없이 구축을 시작하지 않습니다.</b> 근거 없이 시작한 일은 반드시 범위가 늘어납니다.
+          2주 진단이면 어떤 업무부터, 무엇을 상속하고 무엇을 새로 만들지가 항목별로 나옵니다.</p></div>
+      <div class="card"><div class="k">06 AI</div><h3>AI가 잘못 판단하면 어떻게 됩니까</h3>
+        <p>정해진 판단은 AI가 아니라 규칙이 합니다. AI는 해석과 추천을 맡습니다.
+          <b>쓰기는 사람 승인 없이 실행되지 않고</b>, 모든 처리에 권한·기록·예외 검수가 붙습니다.
+          그리고 기록은 고치면 드러나는 사슬로 남습니다.</p></div>
+    </div>
+    <p class="note">여기 없는 질문은 진단 상담에서 직접 여쭤보십시오 —
+      <b>모르는 것은 모른다고 말씀드립니다.</b> 해 본 적 없는 일을 해 봤다고 하지 않습니다.</p>
+  </div>
+</section>
+
 <section class="band">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow"><span class="no">07</span> 효과</div>
+      <div class="eyebrow"><span class="no">11</span> 효과</div>
       <h2>같은 예산으로 더 깊이 들어갑니다</h2>
       <p>플랫폼을 쓰는 이유는 싸게 하려는 것이 아니라, 아낀 시간을 <b>고객 도메인</b>에 쓰기 위해서입니다.</p>
     </div>
@@ -309,11 +476,15 @@
   <div class="wrap">
     <div class="brand">
       <span class="m"><svg width="18" height="18" viewBox="0 0 20 20"><circle cx="4" cy="6" r="2.3" fill="#fff"/><circle cx="15.5" cy="4.5" r="2.3" fill="#fff"/><circle cx="12" cy="15.5" r="2.3" fill="#fff"/><path d="M4 6 15.5 4.5M15.5 4.5 12 15.5M4 6l8 9.5" stroke="#fff" stroke-width="1.4" fill="none" opacity=".85"/></svg></span>
-      <div>모드다 · MODE-DA<small>AX Platform</small></div>
+      <div>모두다 · MODE-DA<small>AX Platform</small></div>
     </div>
     <p class="fine">모듈 구성과 방법론은 실제 구축 사례를 기준으로 기술했습니다.
       고객 환경에 따른 적용 범위·기간·비용은 진단 결과로 산정하며, 표준·규범 인용은 참고 좌표입니다.</p>
+    <p class="fine"><a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a> · 운영 주체 — 사업자 등록 준비 중</p>
   </div>
 </footer>
 
 <script src="assets/site.js" defer></script>
+<script src="assets/nav.js" defer></script>
+</body>
+</html>

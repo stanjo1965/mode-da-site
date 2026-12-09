@@ -1,23 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>과정 비교 · 모드다 AX</title>
+<title>과정 비교 · 모두다 AX</title>
 <meta name="description" content="AX 컨설턴트 · 기업 AX 챔피언 · 프로덕트 창업 — 세 과정의 대상·기간·산출물을 한 장으로 비교합니다.">
+<link rel="canonical" href="courses.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='4' fill='%230f172a'/%3E%3Ccircle cx='4.5' cy='6' r='2' fill='%23fff'/%3E%3Ccircle cx='15' cy='4.8' r='2' fill='%23fff'/%3E%3Ccircle cx='11.5' cy='15' r='2' fill='%23fff'/%3E%3Cpath d='M4.5 6 15 4.8M15 4.8 11.5 15M4.5 6l7 9' stroke='%23fff' stroke-width='1.2' fill='none' opacity='.85'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두다 MODE-DA">
+<meta property="og:title" content="과정 비교 · 모두다 AX">
+<meta property="og:description" content="AX 컨설턴트 · 기업 AX 챔피언 · 프로덕트 창업 — 세 과정의 대상·기간·산출물을 한 장으로 비교합니다.">
+<meta property="og:image" content="assets/og-cover.svg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="과정 비교 · 모두다 AX">
+<meta name="twitter:description" content="AX 컨설턴트 · 기업 AX 챔피언 · 프로덕트 창업 — 세 과정의 대상·기간·산출물을 한 장으로 비교합니다.">
+<meta name="twitter:image" content="assets/og-cover.svg">
+<meta name="theme-color" content="#0f172a">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/concept.css">
-
+</head>
+<body>
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="index.html">
       <span class="m"><svg width="18" height="18" viewBox="0 0 20 20"><circle cx="4" cy="6" r="2.3" fill="#fff"/><circle cx="15.5" cy="4.5" r="2.3" fill="#fff"/><circle cx="12" cy="15.5" r="2.3" fill="#fff"/><path d="M4 6 15.5 4.5M15.5 4.5 12 15.5M4 6l8 9.5" stroke="#fff" stroke-width="1.4" fill="none" opacity=".85"/></svg></span>
-      <div>모드다 <span style="color:var(--text3)">MODE-DA</span><small>AX 교육 플랫폼</small></div>
+      <div>모두다 <span style="color:var(--text3)">MODE-DA</span><small>AX 교육 플랫폼</small></div>
     </a>
-    <nav class="links">
+    <nav class="links" id="navLinks">
       <a href="philosophy.html">사상</a><a href="platform.html">플랫폼</a>
+      <div class="nav-drop" id="navDrop">
+      <button class="nav-drop-btn" id="solBtn" type="button" aria-expanded="false" aria-controls="solPanel" data-href="solutions.html">솔루션 <span class="caret" aria-hidden="true"></span></button>
+      <div class="sol-panel" id="solPanel" role="group" aria-label="솔루션 목록">
+        <div class="sol-grid">
+        <a class="sol-item" href="solution-grounded-knowledge-base.html">
+          <span class="sol-code">S1</span>
+          <span class="sol-text"><strong>근거 있는 지식 기반</strong><em>Grounded Knowledge Base</em><small>출처 없는 답을 하지 않는 지식 기반을 만듭니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-agent-operations.html">
+          <span class="sol-code">S2</span>
+          <span class="sol-text"><strong>AI 운영센터 — 실행하는 AI 조직</strong><em>Agent Operations</em><small>답변이 아니라 실행까지, 사람 승인을 거쳐 갑니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-business-ontology-layer.html">
+          <span class="sol-code">S3</span>
+          <span class="sol-text"><strong>업무 온톨로지 계층</strong><em>Business Ontology Layer</em><small>데이터를 옮기는 게 아니라 업무 객체로 다시 세웁니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-owned-erp.html">
+          <span class="sol-code">S4</span>
+          <span class="sol-text"><strong>소유하는 맞춤 ERP</strong><em>Owned ERP</em><small>업무를 ERP에 맞추지 않습니다. ERP를 업무에 맞춥니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-continuous-modernization.html">
+          <span class="sol-code">S5</span>
+          <span class="sol-text"><strong>무중단 현대화</strong><em>Continuous Modernization</em><small>레거시를 멈추지 않은 채, 모듈 하나씩 바꿉니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-knowledge-compounding.html">
+          <span class="sol-code">S6</span>
+          <span class="sol-text"><strong>지식 복리</strong><em>Knowledge Compounding</em><small>한 일이 다음 일을 빠르게 만듭니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        </div>
+        <a class="sol-all" href="solutions.html">솔루션 전체 보기 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
       <a href="landing.html">AX 컨설턴트</a><a href="champion.html">기업 AX 챔피언</a><a href="startup.html">프로덕트 창업</a><a href="courses.html" class="on">과정 비교</a>
     </nav>
     <div class="navr">
       <button class="tg" id="tg" title="테마 전환" aria-label="테마 전환">◐</button>
       <span class="authbox" data-auth-slot></span>
+      <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navLinks"><span class="bl" aria-hidden="true"></span><span class="bl" aria-hidden="true"></span><span class="bl" aria-hidden="true"></span></button>
     </div>
   </div>
 </header>
@@ -50,7 +106,7 @@
       <div class="card">
         <div class="k">기업 · B2B 전용</div>
         <h3>기업 AX 챔피언 과정</h3>
-        <p><b>사내 암묵지 자산화</b>. “그건 김 대리가 알아”를 대시보드·자동화·에이전트·운영 문서라는
+        <p><b>사내 암묵지 자산화</b>. 담당자 머릿속에만 있던 판단 기준을 대시보드·자동화·에이전트·운영 문서라는
           회사 자산으로 바꿉니다.</p>
         <ul>
           <li>8주 집합교육 · 스프린트 3회</li>
@@ -82,10 +138,23 @@
       <h2>어떤 과정이 나에게 맞을까</h2>
       <p>가장 큰 차이는 “누구의 문제를 푸는가”입니다 — 남의 회사 / 우리 회사 / 내 제품.</p>
     </div>
+
+    <!-- 세 과정을 관통하는 구축 방법론 — 딥트윈 4단계 -->
+    <div class="thread" role="img" aria-label="딥트윈 4단계 — 온톨로지, 데이터와 트윈, 에이전트, 검증과 배포">
+      <div class="n"><div class="s">STEP 1 · 이해</div><h4>온톨로지</h4><p>업무의 개념·관계를 공통 언어로 적는다 — 적히지 않은 업무는 자동화되지 않는다</p></div>
+      <div class="n"><div class="s">STEP 2 · 복제</div><h4>데이터 / 트윈</h4><p>실제 데이터를 연결해 업무의 디지털 쌍둥이를 만든다</p></div>
+      <div class="n"><div class="s">STEP 3 · 판단</div><h4>에이전트</h4><p>AI가 초안·판단을 만들고, 사람이 승인한다 (HITL)</p></div>
+      <div class="n"><div class="s">STEP 4 · 증명</div><h4>검증 · 배포</h4><p>테스트로 확인된 것만 현업에 배포한다</p></div>
+    </div>
+    <p class="fine" style="margin-top:10px;margin-bottom:26px">세 과정 모두 이 딥트윈 방법론 하나로 갑니다 — 대상과 푸는 문제가 다를 뿐입니다.</p>
+
     <div class="tblwrap">
       <table class="tbl">
         <thead>
-          <tr><th style="width:150px">항목</th><th>AX 컨설턴트</th><th>기업 AX 챔피언</th><th>프로덕트 창업</th></tr>
+          <tr><th style="width:150px">항목</th>
+            <th><a href="landing.html" style="color:inherit">AX 컨설턴트</a></th>
+            <th><a href="champion.html" style="color:inherit">기업 AX 챔피언</a></th>
+            <th><a href="startup.html" style="color:inherit">프로덕트 창업</a></th></tr>
         </thead>
         <tbody>
           <tr><th>대상</th>
@@ -117,7 +186,11 @@
           <tr><th>교재</th>
             <td>Day1~Day10 (1,097p) + 강의안 4종 90장</td>
             <td>CDay1~CDay5 (M1~M15 전량)</td>
-            <td>PDay1~PDay2 (M1~M6) <span class="fine">· M7~M15 준비 중</span></td></tr>
+            <td>PDay1~PDay5 (M1~M15 전량) + 강의안 5종 643장</td></tr>
+          <tr><th></th>
+            <td><a href="landing.html" class="btn btn-line sm">과정 상세 보기</a></td>
+            <td><a href="champion.html" class="btn btn-line sm">과정 상세 보기</a></td>
+            <td><a href="startup.html" class="btn btn-line sm">과정 상세 보기</a></td></tr>
         </tbody>
       </table>
     </div>
@@ -162,14 +235,79 @@
   </div>
 </section>
 
+<!-- 자주 묻는 질문 — 답은 세 과정 페이지에 있는 내용의 재배치다 -->
+<section class="band" id="faq">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><span class="no">03</span> 자주 묻는 질문</div>
+      <h2>결정 전에 가장 많이 묻는 것들</h2>
+    </div>
+    <div class="parts">
+      <details class="part">
+        <summary><span class="rn">Q1</span><span><span class="pt">세 과정의 가장 큰 차이는 무엇인가요?</span></span><span class="pl">+</span></summary>
+        <div class="body"><p>“누구의 문제를 푸는가”입니다. AX 컨설턴트는 <b>고객사</b>의 업무 문제를,
+          기업 AX 챔피언은 <b>우리 부서</b>의 업무 문제를, 프로덕트 창업은 <b>시장</b>의 문제를 내 제품으로 풉니다.
+          구축 방법론은 셋 다 딥트윈 하나입니다.</p></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">Q2</span><span><span class="pt">코딩을 못해도 참여할 수 있나요?</span></span><span class="pl">+</span></summary>
+        <div class="body"><p>기업 AX 챔피언 과정은 비개발 임직원을 전제로 설계됐습니다. 코딩보다
+          도메인 맥락·문제 정의·변화 리딩이 챔피언의 핵심 역량입니다. AX 컨설턴트·프로덕트 창업 과정도
+          바이브코딩(AI와 함께 만드는 방식)으로 진행하므로 개발 경력이 전제 조건은 아닙니다.</p></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">Q3</span><span><span class="pt">어떻게 선발하나요?</span></span><span class="pl">+</span></summary>
+        <div class="body"><p>AX 컨설턴트는 <b>인터뷰 선발제</b>입니다. 기업 AX 챔피언은 <b>회사가 지정</b>합니다
+          (부서 리더·핵심 인재). 프로덕트 창업은 별도 선발 없이 참여할 수 있습니다.</p></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">Q4</span><span><span class="pt">수료하면 무엇이 남나요?</span></span><span class="pl">+</span></summary>
+        <div class="body"><p>수료증이 아니라 산출물입니다. 컨설턴트 — 실제 고객 프로젝트 산출물과 배포된 앱 1개, 데뷔 인증.
+          챔피언 — 현업에 적용된 자동화 3건과 부서 실행 청사진. 창업 — 배포된 프로덕트와 런칭 킷, 단위경제 설계.</p></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">Q5</span><span><span class="pt">회사 보안 정책상 외부 AI 도구를 못 쓰는데 가능한가요?</span></span><span class="pl">+</span></summary>
+        <div class="body"><p>기업 과정은 시작 전 정보보안팀과 협의하는 것이 표준 절차입니다. 외부 AI 도구가 제한되면
+          진단 미팅에서 도구 구성을 대체 설계합니다. 실습 과제·예제는 귀사의 실제 업무·데이터·사내 시스템 기반으로 구성합니다.</p></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">Q6</span><span><span class="pt">기업 과정 비용은 어떻게 되나요?</span></span><span class="pl">+</span></summary>
+        <div class="body"><p>진행 방식·인원·기간에 따라 견적을 산정합니다. 8주 표준안 외에 주 2회 반일형,
+          압축(6주)·연장(10~12주) 조정이 가능합니다. <a href="champion.html#contact">도입 문의</a>를 남겨 주시면
+          영업일 기준 2일 이내에 회신드립니다.</p></div>
+      </details>
+      <details class="part">
+        <summary><span class="rn">Q7</span><span><span class="pt">일정과 시간 부담은 어느 정도인가요?</span></span><span class="pl">+</span></summary>
+        <div class="body"><p>AX 컨설턴트 — 5주 약 100시간 하이브리드. 기업 AX 챔피언 — 주 1회 종일 × 8주가 표준이며
+          이론은 영상으로 미리 보고 모인 시간은 실습에 씁니다(주중 자율 과제 별도). 프로덕트 창업 — 5~8주.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"세 과정의 가장 큰 차이는 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"누구의 문제를 푸는가입니다. AX 컨설턴트는 고객사의 업무 문제를, 기업 AX 챔피언은 우리 부서의 업무 문제를, 프로덕트 창업은 시장의 문제를 내 제품으로 풉니다. 구축 방법론은 셋 다 딥트윈 하나입니다."}},
+{"@type":"Question","name":"코딩을 못해도 참여할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"기업 AX 챔피언 과정은 비개발 임직원을 전제로 설계됐습니다. 코딩보다 도메인 맥락·문제 정의·변화 리딩이 핵심 역량입니다. 다른 과정도 바이브코딩으로 진행하므로 개발 경력이 전제 조건은 아닙니다."}},
+{"@type":"Question","name":"어떻게 선발하나요?","acceptedAnswer":{"@type":"Answer","text":"AX 컨설턴트는 인터뷰 선발제, 기업 AX 챔피언은 회사가 지정, 프로덕트 창업은 별도 선발이 없습니다."}},
+{"@type":"Question","name":"수료하면 무엇이 남나요?","acceptedAnswer":{"@type":"Answer","text":"수료증이 아니라 산출물입니다. 컨설턴트는 실제 고객 프로젝트 산출물과 배포된 앱, 챔피언은 현업 적용 자동화 3건과 부서 실행 청사진, 창업은 배포된 프로덕트와 런칭 킷이 남습니다."}},
+{"@type":"Question","name":"회사 보안 정책상 외부 AI 도구를 못 쓰는데 가능한가요?","acceptedAnswer":{"@type":"Answer","text":"시작 전 정보보안팀과 협의하는 것이 표준 절차이며, 외부 AI 도구가 제한되면 진단 미팅에서 도구 구성을 대체 설계합니다."}},
+{"@type":"Question","name":"기업 과정 비용은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"진행 방식·인원·기간에 따라 견적을 산정합니다. 도입 문의를 남기면 영업일 기준 2일 이내에 회신드립니다."}},
+{"@type":"Question","name":"일정과 시간 부담은 어느 정도인가요?","acceptedAnswer":{"@type":"Answer","text":"AX 컨설턴트는 5주 약 100시간 하이브리드, 기업 AX 챔피언은 주 1회 종일 8주 표준, 프로덕트 창업은 5~8주입니다."}}
+]}
+</script>
+
 <footer>
   <div class="wrap">
     <div class="brand">
       <span class="m"><svg width="18" height="18" viewBox="0 0 20 20"><circle cx="4" cy="6" r="2.3" fill="#fff"/><circle cx="15.5" cy="4.5" r="2.3" fill="#fff"/><circle cx="12" cy="15.5" r="2.3" fill="#fff"/><path d="M4 6 15.5 4.5M15.5 4.5 12 15.5M4 6l8 9.5" stroke="#fff" stroke-width="1.4" fill="none" opacity=".85"/></svg></span>
-      <div>모드다 · MODE-DA<small>AX 교육 플랫폼</small></div>
+      <div>모두다 · MODE-DA<small>AX 교육 플랫폼</small></div>
     </div>
     <p class="fine">세 과정 모두 딥트윈 방법론을 공유합니다. 일정·정원·구성은 기수 사정에 따라 변동될 수 있습니다.</p>
+    <p class="fine"><a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a> · 운영 주체 — 사업자 등록 준비 중</p>
   </div>
 </footer>
 
 <script src="assets/site.js" defer></script>
+<script src="assets/nav.js" defer></script>
+</body>
+</html>

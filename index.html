@@ -1,23 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>모드다 MODE-DA — 지식이 복리로 자라는 AI 전환</title>
+<title>모두다 MODE-DA — 지식이 복리로 자라는 AI 전환</title>
 <meta name="description" content="온톨로지로 업무를 적고, AI 에이전트 팀이 만들고, 사람이 승인한다. 끊긴 데이터를 하나의 실로 꿰는 AX 전환 — 플랫폼 · 구축 · 교육.">
+<link rel="canonical" href="index.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='4' fill='%230f172a'/%3E%3Ccircle cx='4.5' cy='6' r='2' fill='%23fff'/%3E%3Ccircle cx='15' cy='4.8' r='2' fill='%23fff'/%3E%3Ccircle cx='11.5' cy='15' r='2' fill='%23fff'/%3E%3Cpath d='M4.5 6 15 4.8M15 4.8 11.5 15M4.5 6l7 9' stroke='%23fff' stroke-width='1.2' fill='none' opacity='.85'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두다 MODE-DA">
+<meta property="og:title" content="모두다 MODE-DA — 지식이 복리로 자라는 AI 전환">
+<meta property="og:description" content="온톨로지로 업무를 적고, AI 에이전트 팀이 만들고, 사람이 승인한다. 끊긴 데이터를 하나의 실로 꿰는 AX 전환 — 플랫폼 · 구축 · 교육.">
+<meta property="og:image" content="assets/og-cover.svg">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="모두다 MODE-DA — 지식이 복리로 자라는 AI 전환">
+<meta name="twitter:description" content="온톨로지로 업무를 적고, AI 에이전트 팀이 만들고, 사람이 승인한다. 끊긴 데이터를 하나의 실로 꿰는 AX 전환 — 플랫폼 · 구축 · 교육.">
+<meta name="twitter:image" content="assets/og-cover.svg">
+<meta name="theme-color" content="#0f172a">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/concept.css">
-
+<link rel="stylesheet" href="assets/solutions.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"모두다 MODE-DA","description":"온톨로지로 업무를 적고, AI 에이전트 팀이 만들고, 사람이 승인한다. 끊긴 데이터를 하나의 실로 꿰는 AX 전환 — 플랫폼 · 구축 · 교육.","url":"index.html"}</script>
+</head>
+<body>
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="index.html">
       <span class="m"><svg width="18" height="18" viewBox="0 0 20 20"><circle cx="4" cy="6" r="2.3" fill="#fff"/><circle cx="15.5" cy="4.5" r="2.3" fill="#fff"/><circle cx="12" cy="15.5" r="2.3" fill="#fff"/><path d="M4 6 15.5 4.5M15.5 4.5 12 15.5M4 6l8 9.5" stroke="#fff" stroke-width="1.4" fill="none" opacity=".85"/></svg></span>
-      <div>모드다 <span style="color:var(--text3)">MODE-DA</span><small>AI 전환 플랫폼</small></div>
+      <div>모두다 <span style="color:var(--text3)">MODE-DA</span><small>AI 전환 플랫폼</small></div>
     </a>
-    <nav class="links">
+    <nav class="links" id="navLinks">
       <a href="philosophy.html">사상</a><a href="platform.html">플랫폼</a>
-      <a href="landing.html">교육</a><a href="courses.html">과정 비교</a><a href="#contact">도입 문의</a>
+      <div class="nav-drop" id="navDrop">
+      <button class="nav-drop-btn" id="solBtn" type="button" aria-expanded="false" aria-controls="solPanel" data-href="solutions.html">솔루션 <span class="caret" aria-hidden="true"></span></button>
+      <div class="sol-panel" id="solPanel" role="group" aria-label="솔루션 목록">
+        <div class="sol-grid">
+        <a class="sol-item" href="solution-grounded-knowledge-base.html">
+          <span class="sol-code">S1</span>
+          <span class="sol-text"><strong>근거 있는 지식 기반</strong><em>Grounded Knowledge Base</em><small>출처 없는 답을 하지 않는 지식 기반을 만듭니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-agent-operations.html">
+          <span class="sol-code">S2</span>
+          <span class="sol-text"><strong>AI 운영센터 — 실행하는 AI 조직</strong><em>Agent Operations</em><small>답변이 아니라 실행까지, 사람 승인을 거쳐 갑니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-business-ontology-layer.html">
+          <span class="sol-code">S3</span>
+          <span class="sol-text"><strong>업무 온톨로지 계층</strong><em>Business Ontology Layer</em><small>데이터를 옮기는 게 아니라 업무 객체로 다시 세웁니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-owned-erp.html">
+          <span class="sol-code">S4</span>
+          <span class="sol-text"><strong>소유하는 맞춤 ERP</strong><em>Owned ERP</em><small>업무를 ERP에 맞추지 않습니다. ERP를 업무에 맞춥니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-continuous-modernization.html">
+          <span class="sol-code">S5</span>
+          <span class="sol-text"><strong>무중단 현대화</strong><em>Continuous Modernization</em><small>레거시를 멈추지 않은 채, 모듈 하나씩 바꿉니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="sol-item" href="solution-knowledge-compounding.html">
+          <span class="sol-code">S6</span>
+          <span class="sol-text"><strong>지식 복리</strong><em>Knowledge Compounding</em><small>한 일이 다음 일을 빠르게 만듭니다.</small></span>
+          <span class="sol-arrow" aria-hidden="true">↗</span>
+        </a>
+        </div>
+        <a class="sol-all" href="solutions.html">솔루션 전체 보기 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+      <a href="assessment.html">진단</a><a href="landing.html">교육</a><a href="courses.html">과정 비교</a><a href="#contact">도입 문의</a>
     </nav>
     <div class="navr">
       <button class="tg" id="tg" title="테마 전환" aria-label="테마 전환">◐</button>
       <span class="authbox" data-auth-slot></span>
+      <button class="burger" id="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navLinks"><span class="bl" aria-hidden="true"></span><span class="bl" aria-hidden="true"></span><span class="bl" aria-hidden="true"></span></button>
     </div>
   </div>
 </header>
@@ -179,16 +237,67 @@
   </div>
 </section>
 
+<!-- 솔루션 -->
+<section id="solutions" class="band" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><span class="no">05</span> 솔루션</div>
+      <h2>구축은 여섯 가지 층으로<br>나눠 제공합니다</h2>
+      <p>따로 파는 제품이 아니라 한 구조의 층입니다. 근거를 세우는 층, 그 위에서 실행하는 층, 결과를 자산으로 남기는 층.
+        교육은 이 구조를 고객사 안에서 직접 다룰 사람을 남기는 쪽입니다 — 구축과 교육은 같은 방법론 위의 두 축입니다.</p>
+    </div>
+    <div class="solrows">
+      <a class="solrow" href="solution-grounded-knowledge-base.html">
+        <div class="c">S1</div>
+        <div><h3>근거 있는 지식 기반</h3><div class="en">Grounded Knowledge Base</div></div>
+        <div class="d">출처 없는 답을 하지 않는 지식 기반을 만듭니다.</div>
+        <div class="a" aria-hidden="true">→</div>
+      </a>
+      <a class="solrow" href="solution-agent-operations.html">
+        <div class="c">S2</div>
+        <div><h3>AI 운영센터</h3><div class="en">Agent Operations</div></div>
+        <div class="d">답변이 아니라 실행까지, 사람 승인을 거쳐 갑니다.</div>
+        <div class="a" aria-hidden="true">→</div>
+      </a>
+      <a class="solrow" href="solution-business-ontology-layer.html">
+        <div class="c">S3</div>
+        <div><h3>업무 온톨로지 계층</h3><div class="en">Business Ontology Layer</div></div>
+        <div class="d">데이터를 옮기는 게 아니라 업무 객체로 다시 세웁니다.</div>
+        <div class="a" aria-hidden="true">→</div>
+      </a>
+      <a class="solrow" href="solution-owned-erp.html">
+        <div class="c">S4</div>
+        <div><h3>소유하는 맞춤 ERP</h3><div class="en">Owned ERP</div></div>
+        <div class="d">업무를 ERP에 맞추지 않습니다. ERP를 업무에 맞춥니다.</div>
+        <div class="a" aria-hidden="true">→</div>
+      </a>
+      <a class="solrow" href="solution-continuous-modernization.html">
+        <div class="c">S5</div>
+        <div><h3>무중단 현대화</h3><div class="en">Continuous Modernization</div></div>
+        <div class="d">레거시를 멈추지 않은 채, 모듈 하나씩 바꿉니다.</div>
+        <div class="a" aria-hidden="true">→</div>
+      </a>
+      <a class="solrow" href="solution-knowledge-compounding.html">
+        <div class="c">S6</div>
+        <div><h3>지식 복리</h3><div class="en">Knowledge Compounding</div></div>
+        <div class="d">한 일이 다음 일을 빠르게 만듭니다.</div>
+        <div class="a" aria-hidden="true">→</div>
+      </a>
+    </div>
+    <p style="margin-top:26px"><a href="solutions.html" class="btn btn-line sm">솔루션 여섯 가지 전체 보기</a></p>
+  </div>
+</section>
+
 <!-- 증거 -->
 <section>
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow"><span class="no">05</span> 증거</div>
+      <div class="eyebrow"><span class="no">06</span> 증거</div>
       <h2>말이 아니라, 돌아가는 것으로</h2>
       <p>아래는 이 방식으로 실제 만들어 검증한 산출물입니다. 상세 범위와 수치는 상담 시 자료로 제공합니다.</p>
     </div>
     <div class="proofs">
-      <div class="proof"><div class="k">ERP · 제약</div><h4>제약 ERP 신규 구축</h4>
+      <div class="proof"><div class="k">ERP</div><h4>기간계 ERP 신규 구축</h4>
         <p>3단계 플랫폼 프로세스(자립 세팅 → 공통모듈 반영 → 신규모듈 구축)로 구축하고,
           무인 반복 점검 루프를 2라운드 무결까지 돌려 완결했습니다.</p>
         <div class="m">공통모듈 상속 · 4로케일 · 자동 검증 게이트</div></div>
@@ -212,7 +321,7 @@
 <section class="band">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow"><span class="no">06</span> 절차</div>
+      <div class="eyebrow"><span class="no">07</span> 절차</div>
       <h2>진단 2주 → 파일럿 6~8주 → 확산</h2>
       <p>처음부터 큰 계약을 권하지 않습니다. 한 쓰레드로 증명한 다음 확장하는 것이 가장 싸고 빠릅니다.</p>
     </div>
@@ -240,7 +349,7 @@
 <section>
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow"><span class="no">07</span> 거버넌스</div>
+      <div class="eyebrow"><span class="no">08</span> 거버넌스</div>
       <h2>자동화의 속도보다,<br>되돌릴 수 있음이 먼저입니다</h2>
       <p>리스크 등급마다 임계값·승인자·제시할 근거를 정해 둡니다. 승인자가 근거 없이 누르는 구조는 게이트가 아니라 고무도장입니다.</p>
     </div>
@@ -260,7 +369,7 @@
 <section class="band">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow"><span class="no">08</span> 팀</div>
+      <div class="eyebrow"><span class="no">09</span> 팀</div>
       <h2>역할별 AI 직원이<br>파이프라인으로 일합니다</h2>
       <p>사람 한 명이 도구를 여러 개 쓰는 방식이 아니라, 역할이 분리된 에이전트가 산출물을 계약처럼 넘기는 방식입니다.
         각 단계에는 통과 게이트가 있습니다.</p>
@@ -287,16 +396,72 @@
 <!-- CTA -->
 <section id="contact">
   <div class="wrap">
-    <div class="cta">
+    <div class="cta consult-intro">
       <div>
         <h3>한 가닥부터 꿰어 보시겠습니까</h3>
         <p>2주 쓰레드 진단이면 어디서 얼마를 잃고 있는지 숫자로 나옵니다. 진단 결과가 마음에 들지 않으면
           거기서 멈추셔도 됩니다 — 진단서는 그대로 고객사 자산으로 남습니다.</p>
       </div>
       <div class="row">
+        <a href="#consult-form" class="btn btn-primary">상담 내용 작성</a>
         <a href="platform.html" class="btn btn-line" style="color:#cdd8ec">플랫폼 자료</a>
       </div>
     </div>
+    <form id="consult-form" class="consult-form">
+      <div class="consult-form-head">
+        <div>
+          <span class="k">CONTACT</span>
+          <h3>도입 상담 신청</h3>
+          <p>아래 내용을 작성하면 메일 쓰기 창이 열립니다. 그 메일을 보내시면 확인 후 회신드리겠습니다.</p>
+        </div>
+        <a href="mailto:sangkeun.jo@gmail.com" class="consult-email">sangkeun.jo@gmail.com</a>
+      </div>
+      <div class="consult-grid">
+        <div class="fld"><label for="consult-company">회사명 <span class="req">*</span></label>
+          <input id="consult-company" name="company" required autocomplete="organization" placeholder="회사명을 입력해 주세요"></div>
+        <div class="fld"><label for="consult-name">담당자명 <span class="req">*</span></label>
+          <input id="consult-name" name="name" required autocomplete="name" placeholder="성함을 입력해 주세요"></div>
+        <div class="fld"><label for="consult-email">이메일 <span class="req">*</span></label>
+          <input id="consult-email" name="email" type="email" required autocomplete="email" placeholder="you@company.com"></div>
+        <div class="fld"><label for="consult-phone">연락처</label>
+          <input id="consult-phone" name="phone" autocomplete="tel" placeholder="010-0000-0000"></div>
+        <div class="fld consult-wide"><label for="consult-topic">관심 분야</label>
+          <select id="consult-topic" name="topic">
+            <option>AX 진단</option><option>AX 플랫폼 구축</option><option>레거시 현대화</option>
+            <option>기업 AX 교육</option><option>기타 문의</option>
+          </select></div>
+        <div class="fld consult-wide"><label for="consult-message">상담 내용 <span class="req">*</span></label>
+          <textarea id="consult-message" name="message" required placeholder="현재 고민, 적용하려는 업무, 희망 일정 등을 알려주세요."></textarea></div>
+      </div>
+      <label class="consult-consent"><input type="checkbox" required> 상담 회신을 위한 개인정보 수집·이용에 동의합니다.</label>
+      <div class="consult-actions">
+        <button type="submit" class="btn btn-primary">메일로 상담 신청하기</button>
+        <span class="fine">이 사이트는 입력 내용을 저장하거나 전송하지 않습니다. 사용하시는 메일 프로그램으로 직접 보내집니다.</span>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- 만드는 사람 — 수행 이력 기반 프로필 -->
+<section class="band">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow"><span class="no">+</span> 만드는 사람</div>
+      <h2>가르치는 사람이 직접 만듭니다</h2>
+      <p>강의 경력이 아니라 구축 이력으로 소개합니다 — 이 사이트와 교육 과정도 같은 방법론으로 만들었습니다.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><div class="k">구축 이력</div><h3>기업 시스템을 만들어 온 손</h3>
+        <p>제조 실행 · 기간계 ERP · 물류 시스템을 사내에서 구축하고 검증했습니다.
+          레거시 분석 → 온톨로지 설계 → 재구축 → 검증의 절차를 사내 구축에서 반복해 왔습니다.</p></div>
+      <div class="card"><div class="k">플랫폼</div><h3>AX 플랫폼과 온톨로지 라이브러리</h3>
+        <p>업종 온톨로지 21모듈과 공통모듈 위에서 도메인만 새로 만드는 AX 플랫폼을 운영합니다.
+          교육에서 가르치는 딥트윈이 이 플랫폼의 작동 방식 그 자체입니다.</p></div>
+      <div class="card"><div class="k">교육 자산</div><h3>교재를 파는 게 아니라 씁니다</h3>
+        <p>AX 컨설턴트 10일 교재 1,097페이지를 포함해 과정 교재·강의안 전량을 직접 제작했습니다.
+          현장에서 쓴 절차가 그대로 교재가 됩니다.</p></div>
+    </div>
+    <p class="fine" style="margin-top:16px">프로필은 수행 이력 기반으로 소개합니다. 상세 이력은 도입 상담에서 확인하실 수 있습니다.</p>
   </div>
 </section>
 
@@ -304,12 +469,25 @@
   <div class="wrap">
     <div class="brand">
       <span class="m"><svg width="18" height="18" viewBox="0 0 20 20"><circle cx="4" cy="6" r="2.3" fill="#fff"/><circle cx="15.5" cy="4.5" r="2.3" fill="#fff"/><circle cx="12" cy="15.5" r="2.3" fill="#fff"/><path d="M4 6 15.5 4.5M15.5 4.5 12 15.5M4 6l8 9.5" stroke="#fff" stroke-width="1.4" fill="none" opacity=".85"/></svg></span>
-      <div>모드다 · MODE-DA<small>AI 전환 플랫폼 · 구축 · 교육</small></div>
+      <div>모두다 · MODE-DA<small>AI 전환 플랫폼 · 구축 · 교육</small></div>
     </div>
     <p class="fine">본 페이지의 방법론·산출물 구성은 실제 수행 사례를 기준으로 작성되었습니다.
       고객별 범위·기간·비용은 진단 결과에 따라 달라지며, 법무·규제 관련 항목은 변호사 검토를 전제로 합니다.
       인용된 외부 조사·사례 수치는 발표 시점 기준이며 최신 공식 출처로 재확인이 필요합니다.</p>
+    <p class="fine"><a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a> · 운영 주체 — 사업자 등록 준비 중</p>
   </div>
 </footer>
 
 <script src="assets/site.js" defer></script>
+<script src="assets/nav.js" defer></script>
+<script>
+/* 상담 폼 — 서버로 보내지 않는다. 입력 내용을 담은 메일 쓰기 창을 연다. */
+(function(){var f=document.getElementById("consult-form");if(!f)return;
+f.addEventListener("submit",function(e){e.preventDefault();
+function v(n){var el=f.elements[n];return el?String(el.value).trim():"";}
+var NL=String.fromCharCode(10);
+var body=["회사명: "+v("company"),"담당자: "+v("name"),"이메일: "+v("email"),"연락처: "+v("phone"),"관심 분야: "+v("topic"),"","상담 내용",v("message")].join(NL);
+location.href="mailto:sangkeun.jo@gmail.com?subject="+encodeURIComponent("[MODE-DA] 도입 상담 신청 — "+v("company"))+"&body="+encodeURIComponent(body);});})();
+</script>
+</body>
+</html>
